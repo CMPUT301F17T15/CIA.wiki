@@ -110,6 +110,7 @@ Post-condition: The user is shown a visual and statistical status indicator that
 
 Flow:  
 1. User views the details about a habit  
+1. System calculates how closely the habit is being followed  
 1. Statistical and visual indicator is displayed, showing how closely the habit is being followed  
 ***
 
