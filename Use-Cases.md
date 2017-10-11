@@ -1,4 +1,3 @@
-# **Use Cases**
 01.01.01:  
 Use Case Name: CreateHabit  
 Primary Actors: User  
@@ -12,7 +11,7 @@ Flow:
 2. User enters in the details of the habit  
 3. User selects the finish option  
 4. The system adds the new habit to the user’s list of habits  
-
+***
 01.02.01:  
 Use Case Name: SetHabitDays  
 Primary Actors: User  
@@ -31,7 +30,7 @@ Exceptions:
 3. If the user has not selected any days  
 3.1 System displays an error  
 3.2 System returns to step 2  
-
+***
 01.03.01:  
 Use Case Name: ViewHabitDetails  
 Primary Actors: User  
@@ -43,7 +42,7 @@ Post-condition: The user will be shown details about the habit.
 Flow:  
 1. The user selects a habit from the list.  
 2. The system displays details about that habit.  
-
+***
 01.04.01:  
 Use Case Name: EditHabitDetails  
 Primary Actors: User  
@@ -62,7 +61,7 @@ Exceptions:
 3.  If the user has made it so that there are no days of the week the habit occurs on  
 3.1 The system displays an error  
 3.2 The system returns to step 2  
-
+***
 01.05.01:  
 Use Case Name: DeleteHabit  
 Primary Actors: User  
@@ -75,7 +74,7 @@ Flow:
 1. User views the details about a habit  
 1. User selects the delete option  
 1. The system removes the habit from the user’s list of habits  
-
+***
 01.06.01:  
 Use Case Name: MaximumDescriptionLengths  
 Primary Actors: User  
@@ -88,7 +87,7 @@ Flow:
 1. X  
 1. Y  
 1. Z  
-
+***
 01.07.01:  
 Use Case Name: ViewTodaysHabits  
 Primary Actors: User  
@@ -100,7 +99,7 @@ Post-condition: The user is given a list of habits they must complete today
 Flow:  
 1. User selects View Daily Habits option  
 1. User is shown the list of habits they must do today  
-
+***
 01.08.01:  
 Use Case Name: ViewHabitStatus  
 Primary Actors: User  
@@ -112,5 +111,5 @@ Post-condition: The user is shown a visual and statistical status indicator that
 Flow:  
 1. User views the details about a habit  
 1. Statistical and visual indicator is displayed, showing how closely the habit is being followed  
-
+***
 
