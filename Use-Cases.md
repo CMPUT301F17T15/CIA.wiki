@@ -98,7 +98,12 @@ Post-condition: The user is given a list of habits they must complete today
 
 Flow:  
 1. User selects View Daily Habits option  
+1. System determines what habits the user must do today  
 1. User is shown the list of habits they must do today  
+
+Exceptions:  
+2. If the user does not have any habits they must do today  
+2.1 The user is shown a message stating that they do not have any habits to do today  
 ***
 01.08.01:  
 Use Case Name: ViewHabitStatus  
