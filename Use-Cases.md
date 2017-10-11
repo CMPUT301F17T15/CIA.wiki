@@ -31,3 +31,16 @@ Exceptions:
 3. If the user has not selected any days  
 3.1 System displays an error  
 3.2 System returns to step 2  
+
+01.03.01:  
+Use Case Name: ViewHabitDetails  
+Primary Actors: User  
+Goal: View details about a habit.  
+Trigger: Select a habit from the list containing them.  
+Precondition: The user knows what habit they want to view details about.  
+Post-condition: The user will be shown details about the habit.  
+
+Flow:  
+1. The user selects a habit from the list.  
+2. The system displays details about that habit.  
+
