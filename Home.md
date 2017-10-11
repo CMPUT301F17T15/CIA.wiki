@@ -1,14 +1,33 @@
 # **Use Cases**
-01.01.01: 
-Use Case Name: CreateHabit
-Primary Actors: User
-Goal: Create a new habit for the user to follow
-Trigger: Choose the create habit option
-Precondition: The user knows what habit to create, and the details concerning the habit.
-Post-condition: The user will have a new habit in their list of habits.
+01.01.01:  
+Use Case Name: CreateHabit  
+Primary Actors: User  
+Goal: Create a new habit for the user to follow  
+Trigger: Choose the create habit option  
+Precondition: The user knows what habit to create, and the details concerning the habit.  
+Post-condition: The user will have a new habit in their list of habits.  
 
 Flow:  
 1. User selects create habit option  
 2. User enters in the details of the habit  
 3. User selects the finish option  
 4. The system adds the new habit to the user’s list of habits  
+
+01.02.01:  
+Use Case Name: SetHabitDays  
+Primary Actors: User  
+Goal: To set what days of the week the habit should occur on  
+Trigger: The user wants to set the details of a new or existing habit  
+Precondition: The user knows what days of the week the habit should occur on  
+Post-condition: On success, the habit will occur on the days the user selected.  
+
+Flow:  
+1. The user prompts the editing of a new or existing habit.  
+2. The user is able to pick what days of the week the habit should occur on.  
+3. The user selects the finish option.  
+4. System sets the days of the week the habit should occur on to what the user picked.  
+
+Exceptions:  
+3. If the user has not selected any days  
+3.1 System displays an error  
+3.2 System returns to step 2  
