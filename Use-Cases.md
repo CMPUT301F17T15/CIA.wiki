@@ -89,4 +89,28 @@ Flow:
 1. Y  
 1. Z  
 
+01.07.01:  
+Use Case Name: ViewTodaysHabits  
+Primary Actors: User  
+Goal: To show the user all the habits they need to do today  
+Trigger: The user selects the View Daily Habits option  
+Precondition: The user has habits that must be done today  
+Post-condition: The user is given a list of habits they must complete today  
+
+Flow:  
+1. User selects View Daily Habits option  
+1. User is shown the list of habits they must do today  
+
+01.08.01:  
+Use Case Name: ViewHabitStatus  
+Primary Actors: User  
+Goal: To show the user details about how closely they are following a habit  
+Trigger: The user views the details about a habit  
+Precondition: The user knows what habit they want to view details about  
+Post-condition: The user is shown a visual and statistical status indicator that illustrates how closely they are following the habit.  
+
+Flow:  
+1. User views the details about a habit  
+1. Statistical and visual indicator is displayed, showing how closely the habit is being followed  
+
 
