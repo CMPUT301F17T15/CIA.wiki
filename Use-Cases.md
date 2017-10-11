@@ -62,3 +62,31 @@ Exceptions:
 3.  If the user has made it so that there are no days of the week the habit occurs on  
 3.1 The system displays an error  
 3.2 The system returns to step 2  
+
+01.05.01:  
+Use Case Name: DeleteHabit  
+Primary Actors: User  
+Goal: To remove a habit from the user’s list of habits  
+Trigger: The user selects the delete habit option  
+Precondition: The user knows what habit they want to delete  
+Post-condition: The habit will be removed from the user’s habit list  
+
+Flow:  
+1. User views the details about a habit  
+1. User selects the delete option  
+1. The system removes the habit from the user’s list of habits  
+
+01.06.01:  
+Use Case Name: MaximumDescriptionLengths  
+Primary Actors: User  
+Goal: To limit the length of the title and reason of any habit  
+Trigger: The user is setting the title or reason of a habit  
+Precondition: The user knows what title or reason they want to select  
+Post-condition: The length of the title is no more than 20 characters, and the length of the reason is no more than 30 characters.  
+
+Flow:  
+1. X  
+1. Y  
+1. Z  
+
+
