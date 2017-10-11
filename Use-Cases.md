@@ -44,3 +44,21 @@ Flow:
 1. The user selects a habit from the list.  
 2. The system displays details about that habit.  
 
+01.04.01:  
+Use Case Name: EditHabitDetails  
+Primary Actors: User  
+Goal: Allow the user to change any of the details surrounding a habit.  
+Trigger: The user views the details about any of the habits they have created.  
+Precondition: The user knows what habit they want to modify, and they know the changes they want to make.  
+Post-condition: On success, all changes made to the habit will be updated in the system.  
+
+Flow:  
+1. User views the details of any habit  
+1. User modifies any of the details surrounding the habit  
+1. User selects the finish option to put the changes into effect.  
+1. The system updates the details about the habit to reflect the changes made.  
+
+Exceptions:  
+3.  If the user has made it so that there are no days of the week the habit occurs on  
+3.1 The system displays an error  
+3.2 The system returns to step 2  
