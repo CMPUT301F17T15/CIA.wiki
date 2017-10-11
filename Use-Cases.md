@@ -50,6 +50,7 @@ Goal: Allow the user to change any of the details surrounding a habit.
 Trigger: The user views the details about any of the habits they have created.  
 Precondition: The user knows what habit they want to modify, and they know the changes they want to make.  
 Post-condition: On success, all changes made to the habit will be updated in the system.  
+Includes (or is it extends???): SetHabitDays
 
 Flow:  
 1. User views the details of any habit  
