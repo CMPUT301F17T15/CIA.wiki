@@ -77,7 +77,7 @@ Flow:
 1. The system removes the habit from the user’s list of habits  
 ***
 01.06.01:  
-Use Case Name: MaximumTitleLength
+Use Case Name: MaximumTitleLength  
 Primary Actors: User  
 Goal: To limit the length of the title of any habit  
 Trigger: The user is setting the title of a habit  
