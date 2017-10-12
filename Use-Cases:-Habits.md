@@ -50,7 +50,7 @@ Goal: Allow the user to change any of the details surrounding a habit.
 Trigger: The user views the details about any of the habits they have created.  
 Precondition: The user knows what habit they want to modify, and they know the changes they want to make.  
 Post-condition: On success, all changes made to the habit will be updated in the system.  
-Includes (or is it extends???): SetHabitDays
+Extends: SetHabitDays
 
 Flow:  
 1. User views the details of any habit  
@@ -77,17 +77,29 @@ Flow:
 1. The system removes the habit from the user’s list of habits  
 ***
 01.06.01:  
-Use Case Name: MaximumDescriptionLengths  
+Use Case Name: MaximumTitleLength
 Primary Actors: User  
-Goal: To limit the length of the title and reason of any habit  
-Trigger: The user is setting the title or reason of a habit  
-Precondition: The user knows what title or reason they want to select  
-Post-condition: The length of the title is no more than 20 characters, and the length of the reason is no more than 30 characters.  
+Goal: To limit the length of the title of any habit  
+Trigger: The user is setting the title of a habit  
+Precondition: The user knows what title they want to select  
+Post-condition: The length of the title is no more than 20 characters.
+Related: MaximumReasonLength
 
 Flow:  
-1. X  
-1. Y  
-1. Z  
+1. The user inputs their title
+1. The controller prevents entry of anything longer than 20 characters
+***
+01.06.02:  
+Use Case Name: MaximumReasonLength  
+Primary Actors: User  
+Goal: To limit the length of the reason of any habit  
+Trigger: The user is setting the reason of a habit  
+Precondition: The user knows what reason they want to select  
+Post-condition: The length of the reason is no more than 30 characters.
+
+Flow:  
+1. The user inputs their reason
+1. The controller prevents entry of anything longer than 30 characters
 ***
 01.07.01:  
 Use Case Name: ViewTodaysHabits  
