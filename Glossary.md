@@ -4,5 +4,3 @@ Profile: A user's unique account.
 Habit History: A list of all habit events that were successfully performed on time, as well as ones that were missed.  
 Geolocation: A location on Earth.  
 Habit Type: A category that a habit will fall under.
-
-This project is distributed under the MIT license.  
