@@ -4,4 +4,4 @@
 **Habit History**: A list of all habit events that were successfully performed on time, as well as ones that were missed.  
 **Geolocation**: A location on Earth.  
 **Habit Type**: A user-defined category that habits can fall under.  
-**(User)[http://www.dictionary.com/browse/user]**: Anyone who uses the application.  
+**[User](http://www.dictionary.com/browse/user)**: Anyone who uses the application.  
