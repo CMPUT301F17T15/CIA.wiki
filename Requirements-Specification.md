@@ -79,16 +79,16 @@ As a participant, I want to view as a list the habit statuses of the participant
 # Geolocation and Maps
 
 US 06.01.01  
-As a participant, I want to optionally attach my current location to a habit event.  
+When the user creates or edits a habit event, they have the option of attaching their current location to it.  
 
 US 06.02.01  
-As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.  
+The user can see a map of the habit events (that have locations) from their own habit history list. Events filtered out from their habit history will not appear on the map either.  
 
 US 06.03.01  
-As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.  
+The user can view a map of the recent habit events (that have locations) from participants that they are following.  
 
 US 06.04.01  
-As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.  
+The user can highlight habit events created by them or by participants they are following that are within 5 km of their current location on Earth.  
 
 # Offline Behavior
 
