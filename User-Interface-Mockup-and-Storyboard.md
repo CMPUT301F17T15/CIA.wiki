@@ -1,30 +1,30 @@
 # **Main page**  
 ![](https://imgur.com/8L7GPFY.jpg)  
-#Create Habit  
+# **Create Habit**  
 ![](https://imgur.com/BrL5vlz.jpg)  
-#Select Starting Date  
+# **Select Starting Date**  
 ![](https://imgur.com/VfZMJ7Z.jpg)  
-#Custom repeat routine  
+# **Custom repeat routine**  
 ![](https://imgur.com/arDrx7b.jpg)  
-#Detail view of habit  
+# **Detail view of habit**  
 ![](https://imgur.com/yOz6FIW.jpg)  
-#Delete current habit  
+# **Delete current habit**  
 ![](https://imgur.com/nI7hofX.jpg)  
-#Edit current habit  
+# **Edit current habit**  
 ![](https://imgur.com/riyqkcn.jpg)  
-#Main page Menu  
+# **Main page Menu**  
 ![](https://imgur.com/dR5jLUt.jpg)  
-#Habit statistic  
+# **Habit statistic**  
 ![](https://imgur.com/NEmfl8X.jpg)  
-#Habit History  
+# **Habit History**  
 ![](https://imgur.com/KA4mkbk.jpg)  
-#Habit Events  
+# **Habit Events**  
 ![](https://imgur.com/JipniOa.jpg)  
-#Habit Events on Map  
+# **Habit Events on Map**  
 ![](https://imgur.com/kMDmuJJ.jpg)  
-#User Profile  
+# **User Profile**  
 ![](https://imgur.com/792lEZL.jpg)  
-#Other Profile  
+# **Other Profile**  
 ![](https://imgur.com/nelxmzt.jpg)  
-#Following  
+# **Following**  
 ![](https://imgur.com/WDdb2cO.jpg)  
