@@ -35,7 +35,7 @@ Use Case Name: ViewFollowedStatus
 Primary Actors: User  
 Goal: User can view habit statuses from the participants that user follows as a list  
 Trigger: User selects the view habits from followed users option  
-Precondition: The user follows at least one other user 
+Precondition: The user follows at least one other user  
 Post-condition: On success, the user will be shown a list of habits that the people they are following have created, ordered by participant identifier then habit title.  
 
 Flow: 
