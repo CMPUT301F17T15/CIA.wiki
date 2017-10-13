@@ -55,7 +55,9 @@ When the application starts, the user can click on a button that lets them creat
 # Habit History
 
 US 04.01.01  
-The user can view the list of habit events they have have successfully completed, as well as the habits that they have failed to complete on time sorted in reverse chronological order.  
+The user can view the list of habit events they have have successfully completed, as well as the habits that they have failed to complete on time sorted in reverse chronological order. 
+
+ * 1. 
 
 US 04.02.01  
 As a participant, I want to filter my habit history list to show only a particular type of habit.  
