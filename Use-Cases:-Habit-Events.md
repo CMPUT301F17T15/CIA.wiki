@@ -8,7 +8,6 @@ Post-condition: The user has a new habit event in their habit history
 Extends: AddHabitEventPhoto  
 
 Flow:  
-1. The user selects the creation event option  
 2. The user enters the details of the habit event  
 3. The system adds the habit event to the user's habit history
 
@@ -22,7 +21,6 @@ Precondition: The user knows what they want the event's comment to be
 Post-condition: On success, the habit event will have it's comment set to what the user entered  
   
 Flow:  
-1. User opens habit event  
 2. User is prompted for input to use as the comment, and the controller prevents them from entering more than 20 characters
 4. The user selects the finish option
 4. The system sets the user's input as the habit event's comment
@@ -38,8 +36,6 @@ Post-condition: The user's chosen photo will be assigned to the habit event
 Includes: StorePhoto  
 
 Flow:  
-1. User edits or is adding a habit event
-2. User selects the pick photo option
 3. User chooses the photo that they want to upload  
 4. The system assigns the selected photo to the habit event  
 
@@ -90,13 +86,12 @@ Flow:
 Use Case Name: StorePhoto  
 Primary Actors: User  
 Goal: Allow the user to store any image in the system, with a size under 65536 bytes  
-Trigger: User attempts to uploads an image into the system
-Precondition: The selected image has a valid format
+Trigger: User picks an image to upload into the system
+Precondition: The selected image has a valid format that is supported by the system
 Post-condition: On success, the image will be stored into the system as is. Otherwise, the photo will be resized to be under 65536 bytes
 Related: AddHabitEventPhoto  
 
 Flow:  
-1. User picks the photo to upload
-2. User selects the upload option
+2. User selects the upload image option
 2. If the image size is not below 65536 bytes, the system resizes it so that it is no more than 65536 bytes
 2. The system uploads that photo to the database
