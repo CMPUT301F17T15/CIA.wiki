@@ -45,15 +45,40 @@
 * "My following" button brings up a list of the recent activity of my followed user.  
 # **Habit statistic**  
 ![](https://imgur.com/NEmfl8X.jpg)  
+* This is the statistic page which helps the user tracking habit progress.  
+* The summarization can be sorted from weekly to yearly.  
+* The Histogram with the date as horizontal x-axis and amount of habits completed as the y-axis.  
+* All the missing habits within the time constraint could be found in the two list view.  
+* selecting dates from the left list will show the detail of what was missing on the right list.  
 # **Habit History**  
 ![](https://imgur.com/KA4mkbk.jpg)  
+* This page can be toggled from the Menu on the main page.  
+* List showing both completed and missed habits.  
+* For each completed habits, the user could add comments or pictures to that Event.  
+* The whole history could also be sorted by type or by keywords.  
+* Top right-hand side has a map icon which could show where the user completes those habits.  
 # **Habit Events**  
 ![](https://imgur.com/JipniOa.jpg)  
+* This is the detail page of completed habit.  
+* User could add comments and pictures to this event.  
+* "Edit" button will save all the changes.  
+* "Delete" button will go back to the previous page and nothing will be changed.  
 # **Habit Events on Map**  
 ![](https://imgur.com/kMDmuJJ.jpg)  
+* This is the map showing all the habit events.  
+* It could be sorted by keyword or habit type.  
 # **User Profile**  
 ![](https://imgur.com/792lEZL.jpg)  
+* This is the user profile page.  
+* Information(name/intro/selfe) can be edited by clicking the "Edit" button.  
+* Also showing how many people are following the user and how many the user is following.  
 # **Other Profile**  
 ![](https://imgur.com/nelxmzt.jpg)  
+* This is the profile page viewing from other users(other perspectives).  
+* The user could decide to "follow" or "unfollow" this profile holder.  
 # **Following**  
 ![](https://imgur.com/WDdb2cO.jpg)  
+* This page could be toggled from the menu on the main page.  
+* The list is showing all the recent activities of the member who followed by the user.  
+* The map icon could also brings up the map page which will showing the location of where were those activities were completed.  
+
