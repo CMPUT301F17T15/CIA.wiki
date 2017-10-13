@@ -4,7 +4,7 @@ Use Case Name: ViewHabitHistory
 Primary Actors: User  
 Goal: Display the user's habit history, sorted in reverse chronological order (the most recent one will be first)  
 Trigger: User selects the view habit history option  
-Precondition: The user has habits they have successfully completed or missed in the past  
+Precondition: The user has habits they have successfully completed or missed in the past, and they are connected to the internet  
 Post-condition: The user is shown a list of all completed habit events, and missed habits sorted in reverse chronological order  
 
 Flow:  
