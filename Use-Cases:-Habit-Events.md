@@ -51,9 +51,9 @@ Use Case Name: ViewHabitEvent
 Primary Actors: User  
 Goal: User can view the details of a selected habit event  
 Trigger: User selects the habit event they want to view  
-Precondition: User is viewing a list of habit events
-Post-condition: The user is shown the details of the selected habit event
-Related: TODO habit history
+Precondition: None  
+Post-condition: The user is shown the details of the selected habit event  
+Related: ViewHabitHistory  
 
 Flow:  
 1. The system displays the details of the habit event the user selects
