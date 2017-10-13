@@ -16,10 +16,10 @@ Flow:
 08.02.01: 
 Use Case Name: ViewOverallRankings
 Primary Actors: User
-Goal: To display a ranking of all users of the application sorted based on their "overall points" score.  
+Goal: To display a ranking of all users of the application sorted based on their "habit points" score.  
 Trigger: The user selects the view overall rankings option.  
 Precondition: None  
-Post-condition: The user is shown a list of all the profiles in the application sorted based on their "overall points" score.  
+Post-condition: The user is shown a list of all the profiles in the application sorted based on their "habit points" score.  
 
 Flow:  
 1. User selects the view overall rankings option  
