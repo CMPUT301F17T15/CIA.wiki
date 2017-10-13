@@ -10,7 +10,7 @@ Post-condition: The followee is sent a message notifying them that the follower 
 
 Flow: 
 1. The system checks to make sure the user is not already following the followee
-1. The system sends a follow request to the followee
+1. The system sends a follow request to the follower
 
 ***
 05.02.01:
