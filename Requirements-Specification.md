@@ -47,7 +47,7 @@ The user can select a habit event and delete it from the system.
 US 02.07.01  
 Any photographic image the user chooses to include as part of a habit event must be under 65536 bytes.  
 
-# Profile
+# [Profile](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Profile)
 
 US 03.01.01  
 When the application starts, the user can click on a button that lets them create a new profile. They will be taken to a screen where they will be able to pick a unique username.  
