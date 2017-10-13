@@ -120,8 +120,9 @@ Flow:
 1. User is shown the list of habits they must do today  
 
 Exceptions:  
-1. If the user does not have any habits they must do today  
+1.  If the user does not have any habits they must do today  
 1.1 The user is shown a message stating that they do not have any habits to do today  
+
 ***
 01.08.01:  
 Use Case Name: ViewHabitStatus  
