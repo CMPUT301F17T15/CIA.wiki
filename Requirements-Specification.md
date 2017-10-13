@@ -57,7 +57,9 @@ When the application starts, the user can click on a button that lets them creat
 US 04.01.01  
 The user can view the list of habit events they have have successfully completed, as well as the habits that they have failed to complete on time sorted in reverse chronological order. 
 
- * 1. 
+* We will enter the database and find all previous habits history we have.
+* We will sort the arraylist by date increment.
+* We will then call the adapter to put arraylist on screen.
 
 US 04.02.01  
 When the user is viewing their habit history list, they have the option to filter it to only show a particular habit.  
