@@ -3,6 +3,8 @@
 * The main page when application start up.  
 * Showing a list of habit type if any.  
 * Each habit type is expandable.  
+* Each histogram beside the habit type could bring up the statistic section.  
+* The statistic window could also be accessed from the menu.  
 * Also showing a list of today's todo list, which can be checked if complete.  
 * Bottom right hand corner the icon with "+" can bring up the create habit window.  
 # **Create Habit**  
