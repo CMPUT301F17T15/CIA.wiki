@@ -12,3 +12,5 @@
 **[User](http://www.dictionary.com/browse/user)**: Anyone who uses the application.  
 
 **[Chronological](http://www.dictionary.com/browse/chronological)**: Appearing in an ascending order based on some attribute. In this application, the attribute will be dates.  
+
+**Follower**: A user who is able to view the statuses of another user's habits.  
