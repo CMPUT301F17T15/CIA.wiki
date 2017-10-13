@@ -8,10 +8,9 @@ Post-condition: On success, details about the event are visible immediately. Oth
 Related: CreateHabitEvent, EditHabitEvent, DeleteHabitEvent  
 
 Flow:
-1. The user adds, edits, or deletes a habit event  
 1. The system verifies that the user is connected to the internet  
 1. Details about the event are updated in the system and available for everyone to see  
 
 Exceptions:  
-2. If the user is not connected to the internet  
-2.1 The system adds the event to a queue of pending events that will all be added when the user goes back online  
+1. If the user is not connected to the internet  
+1.1 The system adds the event to a queue of pending events that will all be added when the user goes back online  
