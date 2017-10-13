@@ -5,3 +5,4 @@
 **[Geolocation](http://www.dictionary.com/browse/geolocation)**: A process used to determine a user's location on Earth.  
 **Habit Type**: A user-defined category that habits can fall under.  
 **[User](http://www.dictionary.com/browse/user)**: Anyone who uses the application.  
+**[Chronological](http://www.dictionary.com/browse/chronological)**: Appearing in an order based on some attribute. In this application, the attribute will be dates.  
