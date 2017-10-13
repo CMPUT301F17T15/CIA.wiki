@@ -27,25 +27,22 @@ Post-condition: The system shows the user a map where locations of the habits in
 
 Flow:  
 1. The system determines the locations of all habit events in the user's filtered habit history  
-2. The system marks the valid locations on a map  
+2. For any event that has a valid location, the system marks the location on a map  
 3. The system displays the map on the user's screen  
 
 ***
 06.03.01:  
-Use Case Name: FollowerLocationView  
-Primary Actors: User  
-Goal: User can view their location of their follower’s recent habit  
-Trigger: User click on their follower page and view, if location is attached they can see a map of their follower’s recent habit location
-Precondition: Follower created a recent habit with their location attached  
-Post-condition: User can view map of their follower's habit  
+Use Case Name: FollowedLocationView  
+Primary Actors: Follower  
+Goal: The follower can view the locations of all recent events from users they are following  
+Trigger: The follower selects the map option when viewing the recent events from followed users list  
+Precondition: The follower is connected to the internet  
+Post-condition: The follower is shown a map with the locations of all recent events from followed users being marked on it  
 
 Flow:  
-1. User selects their follower’s page  
-2. User views one of the most recent habit post of their follower  
-3. User can view a map of their follower’s recent habit location by clicking on their habit location button right below the follower’s habit  
-
-Exception  
-1. Internet Checking: the app needs to check if it’s online to even connect to the follower’s page.  
+1. The system determines the locations of all recent habit events in the followed user events list  
+2. For any event that has a valid location, the system marks the location on a map  
+3. The system displays the map on the follower's screen  
 
 ***
 06.04.01:  
