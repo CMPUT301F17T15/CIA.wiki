@@ -15,7 +15,7 @@ Flow:
 3. User selects the finish option  
 4. The system adds the new habit to the user’s list of habits  
 
-Exceptions:
+Exceptions:  
 4. If the user has not selected any days that the habit will occur on  
 4.1 System displays an error  
 4.2 System returns to step 2  
