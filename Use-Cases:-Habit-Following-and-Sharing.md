@@ -14,7 +14,7 @@ Flow:
 2. The system checks to make sure the user is not already following the followee
 3. The system sends a follow request to the followee
 
-Exceptions:
+Exceptions:  
 3. If the user is not connected to the internet  
 3.1 The system displays an error message  
 3.2 The system returns to step 1  
@@ -30,13 +30,13 @@ Precondition: The follower sends the followee a follow request
 Post-condition: The follower can now see the statuses of all of the followee's habits, and for each of the folowee's habits, they are able to see the most recent event. 
 Related: RequestFollow
 
-Flow: 
+Flow:  
 1. The followee selects a follow request to respond to
 2. The followee selects an option to accept or decline the request
 3. The system removes the request from the followee's list of requests
 4. If the request is accepted, the system adds the followee to the follower's list of followed users
 
-Exceptions:
+Exceptions:  
 2. If the user is not connected to the internet  
 2.1 The system displays an error message  
 2.2 The system returns to step 1  
