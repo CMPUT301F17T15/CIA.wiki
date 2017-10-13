@@ -60,21 +60,21 @@ The user can view the list of habit events they have have successfully completed
  * 1. 
 
 US 04.02.01  
-As a participant, I want to filter my habit history list to show only a particular type of habit.  
+When the user is viewing their habit history list, they have the option to filter it to only show a particular habit.  
 
 US 04.03.01  
-As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.  
+When the user is viewing their habit history list, they can filter it to show only habit events whose comment text contains a specified phrase.  
 
 # Habit Following and Sharing
 
 US 05.01.01  
-As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
+The user can request to follow any other user, allowing them to see the statuses of all their habits, and follow for each of their habits, its most recent event.  
 
 US 05.02.01  
-As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.  
+When the user receives a follow request from another user, they can grant another participant permission to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
 
 US 05.03.01  
-As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.  
+The user can view a list of the habit statuses of the participants they are granted to follow, ordered by participant identifier then habit title.  
 
 # Geolocation and Maps
 
