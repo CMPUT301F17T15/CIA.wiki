@@ -48,7 +48,7 @@ Use Case Name: ViewFollowedStatus
 Primary Actors: User  
 Goal: User can view habit statuses from the participants that user follows as a list  
 Trigger: User selects the view habits from followed users option  
-Precondition: User has at least one person to follow  
+Precondition: The user follows at least one other user 
 Post-condition: The user will be shown a list of habits that the people they are following have created, ordered by participant identifier then habit title.  
 
 Flow: 
@@ -56,3 +56,7 @@ Flow:
 2. The system will go through all of the users that the user followed and keep track of their created habits
 3. The system will sort the habits by the name of the user who created them, and then by the habit title
 4. The system displays the sorted collection
+
+Exceptions:
+4. If there are no habits from any of the followed users
+4.1 A notification is displayed informing the user no habits were found
