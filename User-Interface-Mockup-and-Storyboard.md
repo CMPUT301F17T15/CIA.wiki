@@ -1,5 +1,10 @@
 # **Main page**  
 ![](https://imgur.com/8L7GPFY.jpg)  
+* The main page when application start up.  
+* Showing a list of habit type if any.  
+* Each habit type is expandable.  
+* Also showing a list of today's todo list, which can be checked if complete.  
+* Bottom right hand corner the icon with "+" can bring up the create habit window.  
 # **Create Habit**  
 ![](https://imgur.com/BrL5vlz.jpg)  
 # **Select Starting Date**  
