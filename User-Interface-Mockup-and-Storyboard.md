@@ -80,5 +80,6 @@
 ![](https://imgur.com/WDdb2cO.jpg)  
 * This page could be toggled from the menu on the main page.  
 * The list is showing all the recent activities of the member who followed by the user.  
-* The map icon could also brings up the map page which will showing the location of where were those activities were completed.  
+* The map icon could also bring up the map page which will be showing the location of where were those activities were completed.  
+* The map page could also highlight k nearest habits which completed by others. The value k is a user input distance starting from the user's current location.
 
