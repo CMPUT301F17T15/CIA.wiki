@@ -7,71 +7,52 @@ Trigger: User selects the view habit history option
 Precondition: The user has habits they have successfully completed or missed in the past  
 Post-condition: The user is shown a list of all completed habit events, and missed habits sorted in reverse chronological order  
 
-Flow:    
+Flow:  
 1. The user selects the view habit history option
 2. The system goes through and adds all of the user's successfully completed habit events to a collecton
 3. The system goes through and adds all of the user's missed habit events to the same collection
 4. The system sorts the collection in descending order using the event's date
 4. The system displays the sorted habit history list on the screen
 
-Exception:
-4. If the user has no missed or completed habits
-4.1 The system displays a notification informing the user that they have nothing to show in their history
-
 ***
 04.02.01: 
 
-Use Case Name: HabitFilterByType
+Use Case Name: HabitFilterByType  
+Primary Actors: User  
+Goal: Only habit events falling under a user-specified habit will be displayed in the user's own habit history
+Trigger: User selects the filter by habit option in their habit history
+Precondition: The user has created at least one habit
+Post-condition: The only habits visible in the user's habit history will be the ones falling under the filter habit the user chose
+Includes: ViewHabitHistory
 
-Primary Actors: User
-
-Goal: One the UI of habit history, screen will show only a particular type of habits history after user chooses one type
-
-Trigger: User chooses one particular type.
-
-Precondition: We have all previous habits history in our database and show on screen by order of time.
-
-Post-condition: Screen will only shows the particular type of habits history and sort it by time.
-
-Flow:
-
-1. User should presses the choose button, which the button contains a list of types of habits that user currently has.
-
-2. Then, user can choose one of them.
-
-3. After that, our list of ListView should do search that certain type, which means ListView array will delete the types that do not match.
-
-4. Due to array is already sorted, we do not need do a sort anymore. Since that, we can call adapter to show the new habits history on screen.
-
+Flow:  
+1. User selects the filter by habit option when viewing their habit history
+2. The system displays all of the habits the user has created
+3. The user selects one of the habits to filter by
+4. The user selects the finish option
+5. The system filters out all habit events that are not related to the specified habit
+6. The system displays the filtered history on the screen
 
 ***
 
 04.03.01:
 
-Use Case Name: HabitFilterByComment
-
-Primary Actors: User
-
-Goal: Habit history UI will show the habits that only contain a given word.
-
-Trigger: User input the word that they want to find.
-
-Precondition: We have the previous habits history on our database.
-
-Post-condition: The screen will only show the habits that has comment text with a given word
-
+Use Case Name: HabitFilterByComment  
+Primary Actors: User  
+Goal: Only habit events that have a comment that contains some user-specified text will be shown  
+Trigger: User selects the filter by phrase option in their habit history  
+Precondition: The user has created at least one habit  
+Post-condition: The only habits visible in the user's habit history will be the ones with a comment containing the user-specified text  
+Includes: ViewHabitHistory  
 
 Flow:
-
-1. User should input one word on the search area.
-
-2. After user enters one word, ListView array will go into every habit that array has to see their detail of comment. If doesn’t match what we want to find, ListView should delete it.
-
-3. Call adapter and show on screen.
+1. User views their habit history
+1. User is prompted to enter a phrase to filter their history by
+1. User selects the filter by phrase option
+1. The system goes through all of the events in the habit history, and removes the ones that do not have a comment containing the entered phrase
+6. The system displays the filtered history on the screen
 
 Exceptions:
-
-1.  We need to check the number of words that user inputs. If there is more than one word, we should block every single input from user.
-
-2. If we cannot find the match results, the screen will show notice ‘cannot find matching habits’. Then, under the search area, all input from the user should be deleted. The screen should show all habits history sorted by date.
-
+3. If the user has not entered a phrase
+3.1 The system displays an error message
+3.2 The system returns to step 1
