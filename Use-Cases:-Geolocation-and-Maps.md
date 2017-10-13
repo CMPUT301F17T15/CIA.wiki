@@ -46,15 +46,20 @@ Flow:
 
 ***
 06.04.01:  
-Use Case Name: HighlightLocation  
-Primary Actors: User  
-Goal: User can highlight their location or followers location within 5 km  
-Trigger: User click on their habit or followers habit , that are 5 km away and they can highlight the habit  
-Precondition: User or followers have created a habit and are 5 km apart  
-Post-condition: User highlights a habit  
+Use Case Name: ViewNearbyEventsMap  
+Primary Actors: Follower  
+Goal: View all nearby events from the follower and the users they are following within 5km of their current location  
+Trigger: The follower selects the view nearby events option  
+Precondition: The follower is connected to the internet, and their GPS signal is active  
+Post-condition: On success, the follower is shown a map with all of the locations of nearby events highlighted on it  
 
 Flow:  
-1. User selects their own habit or view a follower’s habit that are 5 km apart  
-2. User clicks the highlight button at the bottom of their habit  
-3. The habit is highlighted and readily viewed  
+1. The system determines the locations of all recent habit events in the followed user events list  
+2. The system determines the locations of all habit events in the user's filtered habit history  
+3. The system requests the user to allow it to use their device's GPS  
+4. For any event that has a valid location within 5km of the follower's current location, the system marks the location on a map  
+5. The system displays the map on the follower's screen  
 
+Exceptions:  
+3. If the user declines the request  
+3.1 The system displays an empty map  
