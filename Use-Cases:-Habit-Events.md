@@ -8,8 +8,8 @@ Post-condition: The user has a new habit event in their habit history
 Extends: AddHabitEventPhoto  
 
 Flow:  
-2. The user enters the details of the habit event  
-3. The system adds the habit event to the user's habit history
+1. The user enters the details of the habit event  
+1. The system adds the habit event to the user's habit history
 
 ***
 02.02.01:  
@@ -21,9 +21,9 @@ Precondition: The user knows what they want the event's comment to be
 Post-condition: On success, the habit event will have it's comment set to what the user entered  
   
 Flow:  
-2. User is prompted for input to use as the comment, and the controller prevents them from entering more than 20 characters
-4. The user selects the finish option
-4. The system sets the user's input as the habit event's comment
+1. User is prompted for input to use as the comment, and the controller prevents them from entering more than 20 characters
+1. The user selects the finish option
+1. The system sets the user's input as the habit event's comment
 
 ***
 02.03.01:  
@@ -36,8 +36,8 @@ Post-condition: The user's chosen photo will be assigned to the habit event
 Includes: StorePhoto  
 
 Flow:  
-3. User chooses the photo that they want to upload  
-4. The system assigns the selected photo to the habit event  
+1. User chooses the photo that they want to upload  
+1. The system assigns the selected photo to the habit event  
 
 ***
 02.04.01:  
@@ -92,6 +92,6 @@ Post-condition: On success, the image will be stored into the system as is. Othe
 Related: AddHabitEventPhoto  
 
 Flow:  
-2. User selects the upload image option
-2. If the image size is not below 65536 bytes, the system resizes it so that it is no more than 65536 bytes
-2. The system uploads that photo to the database
+1. User selects the upload image option
+1. If the image size is not below 65536 bytes, the system resizes it so that it is no more than 65536 bytes
+1. The system uploads that photo to the database
