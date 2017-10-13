@@ -62,21 +62,40 @@ The user can view the list of habit events they have have successfully completed
 * We will then call the adapter to put arraylist on screen.
 
 US 04.02.01  
-When the user is viewing their habit history list, they have the option to filter it to only show a particular habit.  
+When the user is viewing their habit history list, they have the option to filter it to only show a particular habit. 
+
+* User will press the choose button which contains all type of habits we have.
+* After user chooses one, ListView will select only that type and sort by date increment. 
 
 US 04.03.01  
 When the user is viewing their habit history list, they can filter it to show only habit events whose comment text contains a specified phrase.  
+
+* User should input a word on search area.
+* ArrayList will go through all of comment that contains that word.
+* If we find, screen will show the result, which also needs to be sorted by date increment
 
 # Habit Following and Sharing
 
 US 05.01.01  
 The user can request to follow any other user, allowing them to see the statuses of all their habits, and follow for each of their habits, its most recent event.  
 
+
+* User goes into the preofile page of person user wants to follow.
+* User presses 'follow' button, which will allow user to edit a message and sent to that person.
+* If that person allows user to follow, user will receive the habits that that person wants to show.
+
 US 05.02.01  
 When the user receives a follow request from another user, they can grant another participant permission to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
 
+* User goes to friends control page.
+* User uncheck the types of habits that don't want to show.
+* The followers now cannot find that type of habits.
+
 US 05.03.01  
 The user can view a list of the habit statuses of the participants they are granted to follow, ordered by participant identifier then habit title.  
+
+* User goes to main profile page.
+* Screen will show a listView that contains all current habits from the people that user follows.
 
 # Geolocation and Maps
 
