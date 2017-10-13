@@ -42,12 +42,12 @@ A user can select a exsiting habit event from habit history, and view the detail
 
 US 02.05.01  
 The user can select a habit event and edit details around it such as the photograph and comment.  
-* User opens a existing habit event from habit history, and editing the details.  
-* User can click the save button to save the details the User changes.  
+* User opens a existing habit event from habit history, and edits the details.  
+* User can click the save button to save the new details.  
 
 US 02.06.01  
 The user can select a habit event and delete it from the system.  
-* User can use "delete" button to delete the habit event.  
+* User uses the delete option when viewing a habit event to delete it
 
 US 02.07.01  
 Any photographic image the user chooses and upload to include as part of a habit event must be under 65536 bytes.  
@@ -62,32 +62,29 @@ When the application starts, the user can click on a button that lets them creat
 US 04.01.01  
 The user can view the list of habit events they have have successfully completed, as well as the habits that they have failed to complete on time sorted in reverse chronological order. 
 
-* We will enter the database and find all previous habits history we have.
-* We will sort the arraylist by date increment.
-* We will then call the adapter to put arraylist on screen.
+* Search the database to find all previous habits the user has completed or failed
+* Sort the list by date in descending order
 
 US 04.02.01  
 When the user is viewing their habit history list, they have the option to filter it to only show a particular habit. 
 
-* User will press the choose button which contains all type of habits we have.
-* After user chooses one, ListView will select only that type and sort by date increment. 
+* User will choose a filter by habit button to select the habit to use as a filter
+* All habits events falling under a different habit will not be displayed in their habit history
 
 US 04.03.01  
 When the user is viewing their habit history list, they can filter it to show only habit events whose comment text contains a specified phrase.  
 
-* User should input a word on search area.
-* ArrayList will go through all of comment that contains that word.
-* If we find, screen will show the result, which also needs to be sorted by date increment
+* User inputs a phrase in an input box
+* All habit events with a comment that does not include that phrase will not be displayed in their habit history
 
 # [Habit Following and Sharing](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Habit-Following-and-Sharing)
 
 US 05.01.01  
 The user can request to follow any other user, allowing them to see the statuses of all their habits, and follow for each of their habits, its most recent event.  
 
-
-* User goes into the preofile page of person user wants to follow.
-* User presses 'follow' button, which will allow user to edit a message and sent to that person.
-* If that person allows user to follow, user will receive the habits that that person wants to show.
+* User goes into the profile page of any other user that they want to follow
+* User selects the follow option, which will send a notification to the followee
+* The followee can accept or decline the request
 
 US 05.02.01  
 When the user receives a follow request from another user, they can grant another participant permission to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
