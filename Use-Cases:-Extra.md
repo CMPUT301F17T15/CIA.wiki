@@ -7,9 +7,8 @@ Precondition: None
 Post-condition: The user is shown a list of all the profiles in the application sorted based on their "power points" score.  
 
 Flow:  
-1. User selects the view power rankings option  
-2. The system calculates the ordering of the users  
-3. The user is shown the list of profiles sorted accordingly  
+1. The system calculates the ordering of the users  
+1. The user is shown the list of profiles sorted accordingly  
 
 ***
 
@@ -21,10 +20,9 @@ Trigger: The user selects the view overall rankings option.
 Precondition: None  
 Post-condition: The user is shown a list of all the profiles in the application sorted based on their "habit points" score.  
 
-Flow:  
-1. User selects the view overall rankings option  
-2. The system calculates the ordering of the users  
-3. The user is shown the list of profiles sorted accordingly  
+Flow:   
+1. The system calculates the ordering of the users  
+1. The user is shown the list of profiles sorted accordingly  
 
 ***
 
@@ -37,15 +35,14 @@ Precondition: The user knows the name of the habit type they want to create.
 Post-condition: The user will have a new habit type in their list.  
 Includes: CreateHabit  
 
-Flow:  
-1. User selects the create new habit type option.  
-2. User is prompted to enter their new habit type name.  
-3. User selects the finish option
-4. System adds the name to the list of habit type names
+Flow:   
+1. User is prompted to enter their new habit type name.  
+1. User selects the finish option
+1. System adds the name to the list of habit type names
 
 Exceptions:  
-3. If the user chooses a name that already exists in their list of habit type names  
-3.1 The system displays an error  
-3.2 The system returns to step 2  
+2. If the user chooses a name that already exists in their list of habit type names  
+2.1 The system displays an error  
+2.2 The system returns to step 1  
 
 ***
