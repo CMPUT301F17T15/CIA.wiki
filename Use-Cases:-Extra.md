@@ -11,6 +11,8 @@ Flow:
 2. The system calculates the ordering of the users  
 3. The user is shown the list of profiles sorted accordingly  
 
+***
+
 08.02.01: 
 Use Case Name: ViewOverallRankings
 Primary Actors: User
@@ -23,6 +25,8 @@ Flow:
 1. User selects the view overall rankings option  
 2. The system calculates the ordering of the users  
 3. The user is shown the list of profiles sorted accordingly  
+
+***
 
 08.03.01:  
 Use Case Name: CreateHabitType  
@@ -43,3 +47,5 @@ Exceptions:
 3. If the user chooses a name that already exists in their list of habit type names  
 3.1 The system displays an error  
 3.2 The system returns to step 2  
+
+***
