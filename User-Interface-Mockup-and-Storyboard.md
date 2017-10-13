@@ -85,6 +85,6 @@
 * The map page could also highlight k nearest habits which completed by others. The value k is a user input distance starting from the user's current location.  
 
 # **Storyboard**  
-### Direction marked by arror.  
+### Direction marked by arrow.  
 ### Red box is where clicked.  
 ![](https://imgur.com/26ypIYT.jpg)
