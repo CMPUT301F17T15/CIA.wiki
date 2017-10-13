@@ -1,18 +1,18 @@
 04.01.01:
-Use Case Name: SortHabitHisory
-Primary Actors: User
-Goal: The previous habit history will be sorted by the time order. The most recent one will come first.
-Trigger: User goes into this UI interface
-Precondition: We have all data of previous habits history and their data
-Post-condition: We will sort them by data incrementing and display on the screen
+    Use Case Name: SortHabitHisory
+    Primary Actors: User
+    Goal: The previous habit history will be sorted by the time order. The most recent one will come first.
+    Trigger: User goes into this UI interface
+    Precondition: We have all data of previous habits history and their data
+    Post-condition: We will sort them by data incrementing and display on the screen
 
-Flow: 
-We will enter the database and at the same time, create an array for preparing store the ID of each habits.
-We will go through each habit history and find the oldest one and add it to our array.
-So on and so for, we get a list of ID for sorted habits.
-We display them on screen by exact array order.
-	Exception:
-		1.  Screen will empty if there is no any history of habits.
+    Flow:    
+    We will enter the database and at the same time, create an array for preparing store the ID of each habits.
+    We will go through each habit history and find the oldest one and add it to our array.
+    So on and so for, we get a list of ID for sorted habits.
+    We display them on screen by exact array order.
+    Exception:
+	1.  Screen will empty if there is no any history of habits.
 
 ***
 04.02.01: 
