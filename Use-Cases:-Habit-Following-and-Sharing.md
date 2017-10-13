@@ -18,7 +18,7 @@ Flow:
 Use Case Name: RespondToFollowRequest  
 Primary Actors: User (Followee), Follower  
 Goal: User grants another user permission to follow the statuses of all of their habits  
-Trigger: The user selects a follow request to respond to
+Trigger: The user selects a follow request to respond to  
 Precondition: The follower sends the followee a follow request  
 Post-condition: The follower can now see the statuses of all of the followee's habits, and for each of the folowee's habits, they are able to see the most recent event. 
 Related: RequestFollow
@@ -36,7 +36,7 @@ Primary Actors: User
 Goal: User can view habit statuses from the participants that user follows as a list  
 Trigger: User selects the view habits from followed users option  
 Precondition: The user follows at least one other user 
-Post-condition: The user will be shown a list of habits that the people they are following have created, ordered by participant identifier then habit title.  
+Post-condition: On success, the user will be shown a list of habits that the people they are following have created, ordered by participant identifier then habit title.  
 
 Flow: 
 1. The system will go through all of the users that the user followed and keep track of their created habits
