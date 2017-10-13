@@ -5,6 +5,7 @@ Goal: Create a new habit for the user to follow
 Trigger: Choose the create habit option  
 Precondition: The user knows what habit to create, and the details concerning the habit.  
 Post-condition: The user will have a new habit in their list of habits.  
+Extends: CreateHabitType  
 
 Flow:  
 1. User selects create habit option  
