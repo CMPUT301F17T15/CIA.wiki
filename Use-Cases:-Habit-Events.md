@@ -9,7 +9,7 @@ Extends: AddHabitEventPhoto
 
 Flow:  
 1. The user enters the details of the habit event  
-1. The system adds the habit event to the user's habit history
+2. The system adds the habit event to the user's habit history
 
 ***
 02.02.01:  
@@ -22,8 +22,14 @@ Post-condition: On success, the habit event will have it's comment set to what t
   
 Flow:  
 1. User is prompted for input to use as the comment, and the controller prevents them from entering more than 20 characters
-1. The user selects the finish option
-1. The system sets the user's input as the habit event's comment
+2. The user selects the finish option
+3. The system sets the user's input as the habit event's comment  
+
+Exceptions:  
+1. If User enter the comment which over 20 characters.  
+2. System show error with comment.  
+3. System show the information as Flow step 1.  
+
 
 ***
 02.03.01:  
@@ -37,7 +43,7 @@ Includes: StorePhoto
 
 Flow:  
 1. User chooses the photo that they want to upload  
-1. The system assigns the selected photo to the habit event  
+2. The system assigns the selected photo to the habit event  
 
 ***
 02.04.01:  
@@ -64,9 +70,9 @@ Includes: ViewHabitEvent
 
 Flow:  
 1. The user edits the details comprising the habit event  
-1. The user selects the save option  
-1. The system updates the details of the event with what the user chose
-1. The system displays the new details of the event
+2. The user selects the save option  
+3. The system updates the details of the event with what the user chose
+4. The system displays the new details of the event
 
 ***
 02.06.01:  
@@ -93,5 +99,5 @@ Related: AddHabitEventPhoto
 
 Flow:  
 1. User selects the upload image option
-1. If the image size is not below 65536 bytes, the system resizes it so that it is no more than 65536 bytes
-1. The system uploads that photo to the database
+2. If the image size is not below 65536 bytes, the system resizes it so that it is no more than 65536 bytes
+3. The system uploads that photo to the database
