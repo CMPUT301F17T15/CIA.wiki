@@ -1,32 +1,22 @@
 04.01.01:
 
-Use Case Name: SortHabitHisory
-
-Primary Actors: User
-
-Goal: The previous habit history will be sorted by the time order. The most recent one will come first.
-
-Trigger: User goes into this UI interface.
-
-Precondition: We have all data of previous habits history and their data.
-
-Post-condition: We will sort them by data incrementing and display on the screen.
-
+Use Case Name: ViewHabitHistory  
+Primary Actors: User  
+Goal: Display the user's habit history, sorted in reverse chronological order (the most recent one will be first)  
+Trigger: User selects the view habit history option  
+Precondition: The user has habits they have successfully completed or missed in the past  
+Post-condition: The user is shown a list of all completed habit events, and missed habits sorted in reverse chronological order  
 
 Flow:    
-
-1. We will enter the database and at the same time, create an array for preparing store the ID of each habits.
-
-2. We will go through each habit history and find the oldest one and add it to our array.
-
-3. So on and so for, we get a list of ID for sorted habits.
-
-4. We display them on screen by exact array order.
+1. The user selects the view habit history option
+2. The system goes through and adds all of the user's successfully completed habit events to a collecton
+3. The system goes through and adds all of the user's missed habit events to the same collection
+4. The system sorts the collection in descending order using the event's date
+4. The system displays the sorted habit history list on the screen
 
 Exception:
-
-1.  Screen will empty if there is no any history of habits.
-
+4. If the user has no missed or completed habits
+4.1 The system displays a notification informing the user that they have nothing to show in their history
 
 ***
 04.02.01: 
