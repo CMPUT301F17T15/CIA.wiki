@@ -5,14 +5,13 @@ Goal: Allowed user add a habit event to habit history
 Trigger: Add the create habit event option  
 Precondition: User has done the habit as the planned  
 Post-condition: User has a new habit event in user’s habit history  
-  
-  
+
 Flow:  
 1. User click add button of habit event  
 2. User enters the details of the habit event  
 3. System show the habit event in habit history  
   
-
+***
 02.02.01:  
 Use Case Name: AddHabitEventComment  
 Primary Actors: User  
@@ -31,7 +30,8 @@ Exceptions:
 1. If User enter the comment which over 20 characters  
 2. System show error with comment  
 3. System ask user enter the comment in 20 characters  
-  
+
+***
 02.03.01:  
 Use Case Name: AddHabitEventPhoto  
 Primary Actors: User  
@@ -51,7 +51,7 @@ Exception:
 2. If it is not a image file, system show the error  
 3. System hit user to upload a image file.  
 
-
+***
 02.04.01:  
 Use Case Name: ViewHabitEvent  
 Primary Actors: User  
@@ -65,7 +65,7 @@ Flow:
 2. User chooses the habit event he/she want to view  
 3. System show the details of the habit event User selects  
   
-
+***
 02.05.01:  
 Use Case Name: EditHabitEvent  
 Primary Actors: User  
@@ -81,7 +81,7 @@ Flow:
 4. User clicks save button  
 5. System show the new details in habit event  
   
-
+***
 02.06.01:  
 Use Case Name: DeleteHabitEvent  
 Primary Actors: User  
@@ -95,8 +95,7 @@ Flow:
 2. User clicks delete button  
 3. System removes that habit event from habit history  
 
-
-
+***
 02.07.01  
 Use Case Name: StorePhoto  
 Primary Actors: Administrator  
