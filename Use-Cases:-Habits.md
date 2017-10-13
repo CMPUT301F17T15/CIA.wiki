@@ -89,7 +89,7 @@ Primary Actors: User
 Goal: To limit the length of the title of any habit  
 Trigger: The user is setting the title of a habit  
 Precondition: The user knows what title they want to select  
-Post-condition: The length of the title is no more than 20 characters.
+Post-condition: The title is set and has a length of no more than 20 characters.  
 Related: MaximumReasonLength  
 
 Flow:  
@@ -101,7 +101,7 @@ Primary Actors: User
 Goal: To limit the length of the reason of any habit  
 Trigger: The user is setting the reason of a habit  
 Precondition: The user knows what reason they want to select  
-Post-condition: The length of the reason is no more than 30 characters.  
+Post-condition: The reason is set and has a length of no more than 30 characters.  
 Related:  MaximumTitleLength
 
 Flow:  
