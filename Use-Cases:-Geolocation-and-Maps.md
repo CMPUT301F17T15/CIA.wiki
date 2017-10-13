@@ -18,17 +18,17 @@ Exception
 ***
 
 06.02.01:  
-Use Case Name: HistoryLocationView  
+Use Case Name: ViewHistoryMap  
 Primary Actors: User  
-Goal: User can view their location of previous habit in habit history  
-Trigger: User click on their Habit History and one of their habits, if location is attached they can see a map of the habit’s location  
-Precondition: User created their habit, and attached their location to the habit  
-Post-condition: User can view map of their habit’s location   
+Goal: The user can view the locations of all habits in their filtered habit history on a map  
+Trigger: User selects the view map option when viewing their habit history  
+Precondition: The user is connected to the internet  
+Post-condition: The system shows the user a map where locations of the habits in their habit history are marked  
 
 Flow:  
-1. User selects habit history  
-2. User clicks on one of their previous habit with attached location that they want to view  
-3. User can view a map of their habit’s location in the center of the habit’s page  
+1. The system determines the locations of all habit events in the user's filtered habit history  
+2. The system marks the valid locations on a map  
+3. The system displays the map on the user's screen  
 
 ***
 06.03.01:  
