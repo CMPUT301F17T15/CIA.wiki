@@ -123,12 +123,14 @@ Exceptions:
 Use Case Name: ViewHabitStatus  
 Primary Actors: User  
 Goal: To show the user details about how closely they are following a habit  
-Trigger: The user views the details about a habit  
+Trigger: The user selects the view statistics option when viewing details about a habit  
 Precondition: The user knows what habit they want to view details about  
 Post-condition: The user is shown a visual and statistical status indicator that illustrates how closely they are following the habit.  
+Includes: ViewHabitDetails  
 
 Flow:  
 1. User views the details about a habit  
+1. User selects the view statistics option  
 1. System calculates how closely the habit is being followed  
 1. Statistical and visual indicator is displayed, showing how closely the habit is being followed  
 ***
