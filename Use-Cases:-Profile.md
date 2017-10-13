@@ -13,6 +13,6 @@ Flow:
 1. The user is signed into the application on their new profile  
 
 Exceptions:  
-3.  If the user chose a name that is already being used by another profile  
-3.1 The system will display an error  
-3.2 The system returns to step 2  
+2.  If the user chose a name that is already being used by another profile  
+2.1 The system will display an error  
+2.2 The system returns to step 2  
