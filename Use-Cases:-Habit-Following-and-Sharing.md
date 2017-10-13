@@ -57,6 +57,6 @@ Flow:
 3. The system will sort the habits by the name of the user who created them, and then by the habit title
 4. The system displays the sorted collection
 
-Exceptions:
-4. If there are no habits from any of the followed users
-4.1 A notification is displayed informing the user no habits were found
+Exceptions:  
+4. If there are no habits from any of the followed users  
+4.1 A notification is displayed informing the user no habits were found  
