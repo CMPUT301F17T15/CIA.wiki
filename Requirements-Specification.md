@@ -1,28 +1,28 @@
 # Habits
 
 US 01.01.01  
-As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.  
+The user should be able to create a new habit instance by clicking on a button, allowing them to give it a brief title, reason, and a date to start the habit using a create habit activity.  
 
 US 01.02.01  
-As a participant, I want a habit to have a plan for what days of the week it should regularly occur.  
+When creating or editing a habit, users will be able to set what days of the week the habit should regularly occur on by clicking a radio button next to each of the days of the week. For each checked radio button, the habit is meant to occur on the day next to it.  
 
 US 01.03.01  
-As a participant, I want to view a given habit and its details.  
+After a habit is created, the user should be able to view details about the habit by clicking on it in the list of habits.  
 
 US 01.04.01  
-As a participant, I want to edit the details of a habit of mine.  
+When viewing the details of any habit, the user should be able to edit any of the details about the habit as if they were creating it.  
 
 US 01.05.01  
-As a participant, I want to delete a habit of mine.  
+The user should be able to delete any of the habits that they have created by clicking on a button when viewing details about the habit.  
 
 US 01.06.01  
-As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.  
+When creating or editing the title of the habit, the maximum length is 20 characters. For the habit reason, the maximum length is 30 characters.  
 
 US 01.07.01
-As a participant, I want to see what habits I need to do today.  
+The user should be able to choose an option that shows them whatever habits they need to do today.  
 
 US 01.08.01
-As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.  
+When the user views the details of a habit, they will be shown a progress bar showing the ratio between how many times they followed the habit and how many times they should have followed it. There will also be showed a percentage based on the ratio. They will also be given a count of how many times they have completed it, and how many times they should have completed it.
 
 # Habit Events
 
@@ -50,7 +50,7 @@ As a system administrator, I want the storage for each photographic image to be 
 # Profile
 
 US 03.01.01  
-As a participant, I want to be uniquely identifiable.  
+When the application starts, the user can click on a button that lets them create a new profile. They will be taken to a screen where they will be able to pick a unique username.  
 
 # Habit History
 
@@ -91,15 +91,15 @@ As a participant, I want to highlight habit events of mine or by participants I 
 # Offline Behavior
 
 US 07.01.01  
-As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.  
+When the user adds, edits, or deletes a habit event, there will be a check to make sure they are online. If they are offline, the application will add the event to a queue of pending events that will all be added when the user goes back online.  
 
 # Extra
 
 US 08.01.01  
-X  
+Each user is part of a global ranking where their position is determined by how many weeks in a row they have completed 100% of their created habits. They can view the ranking list by pressing a button. In the ranking, each user’s name and rank will be displayed. Their score each week is increased by a number based on how many habits they have created.
 
 US 08.02.01  
-X  
+Each user is part of a global overall ranking where their position is determined by “habit points”. They are assigned habit points by completing habits on time. They can view the ranking list by pressing a button.  
 
 US 08.03.01  
 X  
