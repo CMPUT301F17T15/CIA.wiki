@@ -49,7 +49,7 @@ Use Case Name: ViewHabitEvent
 Primary Actors: User  
 Goal: User can view the details of a selected habit event  
 Trigger: User selects the habit event they want to view  
-Precondition: None
+Precondition: User is viewing a list of habit events
 Post-condition: The user is shown the details of the selected habit event
 Related: TODO habit history
 
@@ -60,43 +60,43 @@ Flow:
 02.05.01:  
 Use Case Name: EditHabitEvent  
 Primary Actors: User  
-Goal: User can edit the selected habit event in their habit history
-Trigger: User clicks edit button of habit event  
-Precondition: there exist habit event and User knows what things he/she want to change  
-Post-condition: User can view changing details of that habit event  
-  
+Goal: The user is able to edit the selected habit event in their own habit history
+Trigger: User selects the edit option when viewing the details of the event
+Precondition: The user knows what details they want to change  
+Post-condition: The user is able to change details of that habit event  
+Includes: ViewHabitEvent  
+
 Flow:  
-1. User opens a habit event from habit history  
-2. User clicks edit button  
-3. User adds or changes new informations or details to habit event  
-4. User clicks save button  
-5. System show the new details in habit event  
-  
+1. The user edits the details comprising the habit event  
+1. The user selects the save option  
+1. The system updates the details of the event with what the user chose
+1. The system displays the new details of the event
+
 ***
 02.06.01:  
 Use Case Name: DeleteHabitEvent  
 Primary Actors: User  
-Goal: User can deletes any habit event in habit history  
-Trigger: User clicks delete button  
-Precondition: User opens habit event from habit history  
-Post-condition: That habit event does not exist  
+Goal: Allow the user to delete a habit event in their own habit history  
+Trigger: User selects the delete option when viewing a habit event in their history  
+Precondition: The user is viewing the event they want to delete  
+Post-condition: The habit event now no longer exists within the system  
 
 Flow:  
-1. User opens a habit event from habit history  
-2. User clicks delete button  
-3. System removes that habit event from habit history  
+1. The system removes the deleted habit event from the user's history
+2. The user is taken back to the page they were previously on
 
 ***
 02.07.01  
 Use Case Name: StorePhoto  
-Primary Actors: Administrator  
-Goal: Administrator store photographic image under 65536 bytes  
-Trigger: User uploads photo  
-Precondition: administrator receive that photo  
-Post-condition: Administrator restore that photo under 65536 bytes  
+Primary Actors: User  
+Goal: Allow the user to store any image in the system, with a size under 65536 bytes  
+Trigger: User attempts to uploads an image into the system
+Precondition: The selected image has a valid format
+Post-condition: On success, the image will be stored into the system as is. Otherwise, the photo will be resized to be under 65536 bytes
 Related: AddHabitEventPhoto  
 
 Flow:  
-1. Administrator receive that photo  
-2. Administrator check the size of the photo  
-3. Administrator change and restore that photo under 65536 bytes  
+1. User picks the photo to upload
+2. User selects the upload option
+2. If the image size is not below 65536 bytes, the system resizes it so that it is no more than 65536 bytes
+2. The system uploads that photo to the database
