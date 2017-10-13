@@ -1,7 +1,7 @@
 ***
 05.01.01: 
 
-Use Case Name: RequestFollow
+Use Case Name: RequestFollow  
 Primary Actors: User (Follower), Followee (user being followed)  
 Goal: The user requests to follow another user  
 Trigger: User selects the follow option in another user's profile  
@@ -22,8 +22,8 @@ Exceptions:
 ***
 05.02.01:
 
-Use Case Name: RespondToFollowRequest
-Primary Actors: User (Followee), Follower
+Use Case Name: RespondToFollowRequest  
+Primary Actors: User (Followee), Follower  
 Goal: User grants another user permission to follow the statuses of all of their habits  
 Trigger: The user selects a follow request to respond to
 Precondition: The follower sends the followee a follow request  
