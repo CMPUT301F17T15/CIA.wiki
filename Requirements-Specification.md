@@ -22,30 +22,30 @@ US 01.07.01
 The user should be able to choose an option that shows them whatever habits they need to do today.  
 
 US 01.08.01
-When the user views the details of a habit, they will be shown a progress bar showing the ratio between how many times they followed the habit and how many times they should have followed it. There will also be showed a percentage based on the ratio. They will also be given a count of how many times they have completed it, and how many times they should have completed it.
+When the user views the details of a habit, they will be shown a progress bar showing the ratio between how many times they followed the habit and how many times they should have followed it. There will also be showed a percentage based on the ratio. They will also be given a count of how many times they have completed it, and how many times they should have completed it.  
 
 # Habit Events
 
 US 02.01.01  
-As a participant, I want to add a habit event to my habit history when I have done a habit as planned.  
+When a user successfully completes a habit on time, a new habit event will be added to their habit history.  
 
 US 02.02.01  
-As a participant, I want a habit event to have an optional comment of no more than 20 characters.  
+When a user creates or edits a habit event, it can be given an optional comment of at most 20 characters.  
 
 US 02.03.01  
-As a participant, I want a habit event to have an optional photograph to record what happened.  
+A user can choose a photograph and assign it to a new or existing habit event.   
 
 US 02.04.01  
-As a participant, I want to view a given habit event and all its available details.  
+A user can select a habit event and view the details surrounding the event, such as the photograph and comment.  
 
 US 02.05.01  
-As a participant, I want to edit the details of a habit event of mine.  
+The user can select a habit event and edit details around it.  
 
 US 02.06.01  
-As a participant, I want to delete a habit event of mine.  
+The user can select a habit event and delete it from the system.  
 
 US 02.07.01  
-As a system administrator, I want the storage for each photographic image to be under 65536 bytes.  
+Any photographic image the user chooses to include as part of a habit event must be under 65536 bytes.  
 
 # Profile
 
@@ -102,4 +102,4 @@ US 08.02.01
 Each user is part of a global overall ranking where their position is determined by “habit points”. They are assigned habit points by completing habits on time. They can view the ranking list by pressing a button.  
 
 US 08.03.01  
-X  
+The user can create a new habit type when they are creating a new habit. Any habit they can falls a habit type.  
