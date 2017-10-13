@@ -3,7 +3,7 @@ Use Case Name: CreateHabitEvent
 Primary Actors: User  
 Goal: Allow the user to add a habit event to their habit history  
 Trigger: The user selects the create habit event option  
-Precondition: User has completed the habit that the event is based off of on time
+Precondition: User has completed the habit that the event is based off of on time  
 Post-condition: The user has a new habit event in their habit history  
 Extends: AddHabitEventPhoto  
 
