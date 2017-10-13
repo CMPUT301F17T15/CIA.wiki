@@ -25,12 +25,6 @@ Flow:
 2. The user selects the finish option
 3. The system sets the user's input as the habit event's comment  
 
-Exceptions:  
-1. If User enter the comment which over 20 characters.  
-2. System show error with comment.  
-3. System show the information as Flow step 1.  
-
-
 ***
 02.03.01:  
 Use Case Name: AddHabitEventPhoto  
