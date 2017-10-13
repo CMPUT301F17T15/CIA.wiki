@@ -32,7 +32,7 @@ Flow:
 
 ***
 06.03.01:  
-Use Case Name: FollowedLocationView  
+Use Case Name: ViewFollowedEventsMap  
 Primary Actors: Follower  
 Goal: The follower can view the locations of all recent events from users they are following  
 Trigger: The follower selects the map option when viewing the recent events from followed users list  
