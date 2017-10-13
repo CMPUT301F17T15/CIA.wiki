@@ -14,10 +14,12 @@ Edit current habit
 ![](https://imgur.com/riyqkcn.jpg)  
 Main page Menu  
 ![](https://imgur.com/dR5jLUt.jpg)  
+Habit statistic  
+![](https://imgur.com/NEmfl8X.jpg)  
 Habit History  
 ![](https://imgur.com/KA4mkbk.jpg)  
 Habit Events  
 ![](https://imgur.com/JipniOa.jpg)  
 Habit Events on Map  
-![](https://imgur.com/kMDmuJJ.jpg)
+![](https://imgur.com/kMDmuJJ.jpg)  
 
