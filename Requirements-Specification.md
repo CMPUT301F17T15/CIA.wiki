@@ -1,5 +1,5 @@
-# Habits
-[More Detail](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Habits)
+# Habits  [More Details](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Habits)
+
 US 01.01.01  
 The user should be able to create a new habit instance by clicking on a button, allowing them to give it a brief title, reason, and a date to start the habit using a create habit activity.  
 
