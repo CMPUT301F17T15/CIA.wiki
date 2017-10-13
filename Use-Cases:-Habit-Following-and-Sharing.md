@@ -1,46 +1,45 @@
 ***
 05.01.01: 
 
-Use Case Name: HabitFollowAsk  
-Primary Actors: User  
-Goal: User can ask other participant to allow following their statues  
-Trigger: User presses send button  
-Precondition: User goes into the main profile page from other users  
+Use Case Name: RequestFollow
+Primary Actors: User (Follower), Followee (user being followed)  
+Goal: The user requests to follow another user  
+Trigger: User selects the follow option in another user's profile  
+Precondition: The user knows who they want to follow, and the two users are not the same  
 Post-condition: User can send the request of following. That user could see it and choose to allow or not.  
 
 Flow: 
-1. User could enter other user’s main page through community.
-2. There is a following button, user should press the button after user decides to follow that person.
-3. There is a small dialog box that can input ‘why you want to follow this person’.
-4. After entering the reason, user can press the following button. If succeed, screen will show notice ‘succeed’.
-5. Other person should receive a dialog with user’s message two buttons ‘yes’ and ‘no’.
-6. If that person presses ‘yes’, user can receive their statues now. 
+1. User is shown the profile of a different user
+1. User selects the follow option
+2. The system checks to make sure the user is not already following the followee
+3. The system sends a follow request to the followee
 
 Exceptions:
-
-1. Internet check, if there is no internet, user should receive a warning ‘please check your internet.’ after pressing the send button.
+3. If the user is not connected to the internet  
+3.1 The system displays an error message  
+3.2 The system returns to step 1  
 
 ***
 05.02.01:
 
-Use Case Name: HabitsAllowToSee  
-Primary Actors: User  
-Goal: User can grant another participant permission to follow the statuses of all habits  
-Trigger: User presses the Save button  
-Precondition: User enters the friends control interface.  
-Post-condition: User can now just show what types of habits that user wants to show to friends, which are sorted by date.  
+Use Case Name: RespondToFollowRequest
+Primary Actors: User (Followee), Follower
+Goal: User grants another user permission to follow the statuses of all of their habits  
+Trigger: The user selects a follow request to respond to
+Precondition: The follower sends the followee a follow request  
+Post-condition: The follower can now see the statuses of all of the followee's habits, and for each of the folowee's habits, they are able to see the most recent event. 
+Related: RequestFollow
 
 Flow: 
-1. User enters the friends control interface, there has a ListView that shows all current type of habits and a check button.
-2. Initially, all current types should be checked, then user can uncheck the types, which means user does not want to show this type to followers.
-3. User can input the date period for ‘start’ to ‘end’. Now, followers can only see the habits of user from that period.
-4. User should presses the save button.
-
-UI can back to follower interface.
+1. The followee selects a follow request to respond to
+2. The followee selects an option to accept or decline the request
+3. The system removes the request from the followee's list of requests
+4. If the request is accepted, the system adds the followee to the follower's list of followed users
 
 Exceptions:
-1. We should check the Internet. If there is no internet, there should be a notice ‘Please check the internet’
-The starting date cannot exceed to the current date. 
+2. If the user is not connected to the internet  
+2.1 The system displays an error message  
+2.2 The system returns to step 1  
 
 ***
 05.03.01:
