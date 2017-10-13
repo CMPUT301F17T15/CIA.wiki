@@ -1,3 +1,4 @@
+***
 05.01.01: 
 
 Use Case Name: HabitFollowAsk
@@ -31,6 +32,8 @@ Exceptions:
 
 1. Internet check, if there is no internet, user should receive a warning ‘please check your internet.’ after pressing the send button.
 
+
+***
 05.02.01:
 
 Use Case Name: HabitsAllowToSee
@@ -63,7 +66,7 @@ Exceptions:
 1. We should check the Internet. If there is no internet, there should be a notice ‘Please check the internet’
 The starting date cannot exceed to the current date. 
 
-
+***
 05.03.01:
 
 Use Case Name: ViewOthersStatuses
