@@ -52,7 +52,7 @@ Flow:
 1. The system goes through all of the events in the habit history, and removes the ones that do not have a comment containing the entered phrase
 6. The system displays the filtered history on the screen
 
-Exceptions:
-3. If the user has not entered a phrase
-3.1 The system displays an error message
-3.2 The system returns to step 1
+Exceptions:  
+3. If the user has not entered a phrase  
+3.1 The system displays an error message  
+3.2 The system returns to step 1  
