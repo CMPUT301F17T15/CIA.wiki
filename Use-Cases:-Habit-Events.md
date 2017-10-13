@@ -8,9 +8,9 @@ Post-condition: User has a new habit event in user’s habit history
   
   
 Flow:  
-User click add button of habit event  
-User enters the details of the habit event  
-System show the habit event in habit history  
+1. User click add button of habit event  
+2. User enters the details of the habit event  
+3. System show the habit event in habit history  
   
 
 02.02.01:  
@@ -22,15 +22,15 @@ Precondition: User knows what kind of comment he/she want to add
 Post-condition: User has a habit event with his/her comment  
   
 Flow:  
-User opens habit event  
-Use clicks comment  
-Use enters the information or detail into comment box  
-System show the comment User add.  
+1. User opens habit event  
+2. Use clicks comment  
+3. Use enters the information or detail into comment box  
+4.System show the comment User add.  
   
 Exceptions:  
-If User enter the comment which over 20 characters  
-System show error with comment  
-System ask user enter the comment in 20 characters  
+1. If User enter the comment which over 20 characters  
+2. System show error with comment  
+3. System ask user enter the comment in 20 characters  
   
 02.03.01:  
 Use Case Name: AddHabitEventPhoto  
@@ -41,15 +41,15 @@ Precondition: User has a photo which he/she want to upload
 Post-condition: User has a habit event with an photo  
   
 Flow:  
-User opens habit event  
-User clicks upload photo button  
-User chooses the photo he/she want to upload  
-System shows the photo in habit event  
+1. User opens habit event  
+2. User clicks upload photo button  
+3. User chooses the photo he/she want to upload  
+4. System shows the photo in habit event  
   
 Exception:  
-checking the uploading file is not a image file or not.  
-If it is not a image file, system show the error  
-System hit user to upload a image file.  
+1. checking the uploading file is not a image file or not.  
+2. If it is not a image file, system show the error  
+3. System hit user to upload a image file.  
 
 
 02.04.01:  
@@ -61,9 +61,9 @@ Precondition: there exist habit event in the habit history
 Post-condition: User can view the detail of habit event  
   
 Flow:  
-User opens habit history  
-User chooses the habit event he/she want to view  
-System show the details of the habit event User selects  
+1. User opens habit history  
+2. User chooses the habit event he/she want to view  
+3. System show the details of the habit event User selects  
   
 
 02.05.01:  
@@ -75,11 +75,11 @@ Precondition: there exist habit event and User knows what things he/she want to 
 Post-condition: User can view changing details of that habit event  
   
 Flow:  
-User opens a habit event from habit history  
-User clicks edit button  
-User adds or changes new informations or details to habit event  
-User clicks save button  
-System show the new details in habit event  
+1. User opens a habit event from habit history  
+2. User clicks edit button  
+3. User adds or changes new informations or details to habit event  
+4. User clicks save button  
+5. System show the new details in habit event  
   
 
 02.06.01:  
@@ -91,9 +91,9 @@ Precondition: User opens habit event from habit history
 Post-condition: That habit event does not exist  
 
 Flow:  
-User opens a habit event from habit history  
-User clicks delete button  
-System removes that habit event from habit history  
+1. User opens a habit event from habit history  
+2. User clicks delete button  
+3. System removes that habit event from habit history  
 
 
 
@@ -106,6 +106,6 @@ Precondition: administrator receive that photo
 Post-condition: Administrator restore that photo under 65536 bytes  
   
 Flow:  
-Administrator receive that photo  
-Administrator check the size of the photo  
-Administrator change and restore that photo under 65536 bytes  
+1. Administrator receive that photo  
+2. Administrator check the size of the photo  
+3. Administrator change and restore that photo under 65536 bytes  
