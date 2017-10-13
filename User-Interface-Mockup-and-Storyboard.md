@@ -12,5 +12,9 @@ Delete current habit
 ![](https://imgur.com/nI7hofX.jpg)  
 Edit current habit  
 ![](https://imgur.com/riyqkcn.jpg)  
+Main page Menu  
+![](https://imgur.com/dR5jLUt.jpg)  
+Habit History  
+![](https://imgur.com/KA4mkbk.jpg)  
 
 
