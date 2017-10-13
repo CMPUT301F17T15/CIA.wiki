@@ -13,7 +13,6 @@ Flow:
 3. The system sets their current location to the habit event's location
 
 Exception  
-1. If the user does not accept the request
-1.1 The system displays an error message
-
+1. If the user does not accept the request  
+1.1 The system displays an error message  
 ***
