@@ -20,7 +20,7 @@ Primary Actors: User (Followee), Follower
 Goal: User grants another user permission to follow the statuses of all of their habits  
 Trigger: The user selects a follow request to respond to  
 Precondition: The followee is connected to the internet  
-Post-condition: The follower can now see the statuses of all of the followee's habits, and for each of the folowee's habits, they are able to see the most recent event.  
+Post-condition: The follower can now see the statuses of all of the followee's habits, and for each of the followee's habits, they are able to see the most recent event.  
 Related: RequestFollow
 
 Flow:  
