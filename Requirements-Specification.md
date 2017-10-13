@@ -18,10 +18,10 @@ The user should be able to delete any of the habits that they have created by cl
 US 01.06.01  
 When creating or editing the title of the habit, the maximum length is 20 characters. For the habit reason, the maximum length is 30 characters.  
 
-US 01.07.01
+US 01.07.01  
 The user should be able to choose an option that shows them whatever habits they need to do today.  
 
-US 01.08.01
+US 01.08.01  
 When the user views the details of a habit, they will be shown a progress bar showing the ratio between how many times they followed the habit and how many times they should have followed it. There will also be showed a percentage based on the ratio. They will also be given a count of how many times they have completed it, and how many times they should have completed it.  
 
 # Habit Events
