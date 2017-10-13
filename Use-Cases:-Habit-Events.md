@@ -32,7 +32,7 @@ Primary Actors: User
 Goal: Allow the user to add an optional photo to a habit event  
 Trigger: The user selects the pick photo option  
 Precondition: The user has a photo which that they want to use  
-Post-condition: The user's chosen photo will be assigned to the habit event
+Post-condition: The user's chosen photo will be assigned to the habit event  
 Includes: StorePhoto  
 
 Flow:  
