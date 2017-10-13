@@ -62,8 +62,8 @@ Flow:
 02.05.01:  
 Use Case Name: EditHabitEvent  
 Primary Actors: User  
-Goal: The user is able to edit the selected habit event in their own habit history
-Trigger: User selects the edit option when viewing the details of the event
+Goal: The user is able to edit the selected habit event in their own habit history  
+Trigger: User selects the edit option when viewing the details of the event  
 Precondition: The user knows what details they want to change  
 Post-condition: The user is able to change details of that habit event  
 Includes: ViewHabitEvent  
@@ -92,9 +92,9 @@ Flow:
 Use Case Name: StorePhoto  
 Primary Actors: User  
 Goal: Allow the user to store any image in the system, with a size under 65536 bytes  
-Trigger: User picks an image to upload into the system
-Precondition: The selected image has a valid format that is supported by the system
-Post-condition: On success, the image will be stored into the system as is. Otherwise, the photo will be resized to be under 65536 bytes
+Trigger: User picks an image to upload into the system  
+Precondition: The selected image has a valid format that is supported by the system  
+Post-condition: On success, the image will be stored into the system as is. Otherwise, the photo will be resized to be under 65536 bytes  
 Related: AddHabitEventPhoto  
 
 Flow:  
