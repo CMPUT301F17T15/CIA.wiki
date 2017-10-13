@@ -6,4 +6,11 @@ Select Starting Date
 ![](https://imgur.com/VfZMJ7Z.jpg)  
 Custom repeat routine  
 ![](https://imgur.com/arDrx7b.jpg)  
+Detail view of habit  
+![](https://imgur.com/yOz6FIW.jpg)  
+Delete current habit  
+![](https://imgur.com/nI7hofX.jpg)  
+Edit current habit  
+![](https://imgur.com/riyqkcn.jpg)  
+
 
