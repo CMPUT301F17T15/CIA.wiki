@@ -7,7 +7,6 @@ Precondition: The user knows what name they want to choose
 Post-condition: On success, the user will be given a new profile that is uniquely identifiable by the name they chose.  
 
 Flow:  
-1. User selects the create profile option  
 1. User is prompted for a unique name that identifies their profile  
 1. User selects the finish option  
 1. The system creates a new profile for the user  
