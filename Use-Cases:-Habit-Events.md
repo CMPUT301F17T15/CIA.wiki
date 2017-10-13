@@ -50,7 +50,8 @@ Post-condition: The user is shown the details of the selected habit event
 Related: ViewHabitHistory  
 
 Flow:  
-1. The system displays the details of the habit event the user selects
+1. The system gets the details of the selected habit event  
+1. The system displays the event's details  
 
 ***
 02.05.01:  
@@ -58,7 +59,7 @@ Use Case Name: EditHabitEvent
 Primary Actors: User  
 Goal: The user is able to edit the selected habit event in their own habit history  
 Trigger: User selects the edit option when viewing the details of the event  
-Precondition: The user knows what details they want to change  
+Precondition: The user knows what details they want to change and is connected to the internet  
 Post-condition: The user is able to change details of that habit event  
 Includes: ViewHabitEvent  
 
