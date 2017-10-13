@@ -89,15 +89,11 @@ The user can request to follow any other user, allowing them to see the statuses
 US 05.02.01  
 When the user receives a follow request from another user, they can grant another participant permission to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
 
-* User goes to friends control page.
-* User uncheck the types of habits that don't want to show.
-* The followers now cannot find that type of habits.
+* User goes to their follow requests page
+* User selects a request and accepts/declines it
 
 US 05.03.01  
 The user can view a list of the habit statuses of the participants they are granted to follow, ordered by participant identifier then habit title.  
-
-* User goes to main profile page.
-* Screen will show a listView that contains all current habits from the people that user follows.
 
 # [Geolocation and Maps](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Geolocation-and-Maps)
 
