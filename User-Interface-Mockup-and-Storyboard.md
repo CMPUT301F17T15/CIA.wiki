@@ -1,4 +1,4 @@
-# **User Interface Mockup**
+# **User Interface Mockup**  
 ### **Main page**  
 ![](https://imgur.com/8L7GPFY.jpg)  
 * This is the main page when the application starts up.  
@@ -82,5 +82,9 @@
 * This page could be toggled from the menu on the main page.  
 * The list is showing all the recent activities of the member who followed by the user.  
 * The map icon could also bring up the map page which will be showing the location of where were those activities were completed.  
-* The map page could also highlight k nearest habits which completed by others. The value k is a user input distance starting from the user's current location.
+* The map page could also highlight k nearest habits which completed by others. The value k is a user input distance starting from the user's current location.  
 
+# **Storyboard**  
+### Direction marked by arror.  
+### Red box is where clicked.  
+![](https://imgur.com/26ypIYT.jpg)
