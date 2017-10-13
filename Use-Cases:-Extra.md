@@ -13,8 +13,8 @@ Flow:
 ***
 
 08.02.01: 
-Use Case Name: ViewOverallRankings
-Primary Actors: User
+Use Case Name: ViewOverallRankings  
+Primary Actors: User  
 Goal: To display a ranking of all users of the application sorted based on their "habit points" score.  
 Trigger: The user selects the view overall rankings option.  
 Precondition: None  
