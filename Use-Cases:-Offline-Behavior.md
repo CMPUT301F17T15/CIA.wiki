@@ -3,7 +3,7 @@ Use Case Name: HabitEventActivity
 Primary Actors: User  
 Goal: To allow the user to perform an event-related activity that does not become visible by others until the user is online.  
 Trigger: The user adds, edits, or deletes a habit event.  
-Precondition: The user knows what kind of habit to perform an activity for.
+Precondition: The user knows what kind of habit to perform an activity for.  
 Post-condition: If the user is online, details about the event are visible immediately. Otherwise, they will not become visible until the user regains connectivity.  
 
 Flow:
