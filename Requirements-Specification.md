@@ -102,4 +102,4 @@ US 08.02.01
 Each user is part of a global overall ranking where their position is determined by “habit points”. They are assigned habit points by completing habits on time. They can view the ranking list by pressing a button.  
 
 US 08.03.01  
-The user can create a new habit type when they are creating a new habit. Any habit they can falls a habit type.  
+The user can create a new habit type when they are creating a new habit. Any habit they create falls a habit type.  
