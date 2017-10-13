@@ -9,8 +9,8 @@ Precondition: The user knows who they want to follow, and the two users are not 
 Post-condition: The followee is sent a message notifying them that the follower has requested to follow them  
 
 Flow: 
-2. The system checks to make sure the user is not already following the followee
-3. The system sends a follow request to the followee
+1. The system checks to make sure the user is not already following the followee
+1. The system sends a follow request to the followee
 
 ***
 05.02.01:
@@ -24,9 +24,9 @@ Post-condition: The follower can now see the statuses of all of the followee's h
 Related: RequestFollow
 
 Flow:  
-2. The followee selects an option to accept or decline the request
-3. The system removes the request from the followee's list of requests
-4. If the request is accepted, the system adds the followee to the follower's list of followed users
+1. The followee selects an option to accept or decline the request
+1. The system removes the request from the followee's list of requests
+1. If the request is accepted, the system adds the followee to the follower's list of followed users
 
 ***
 05.03.01:
@@ -39,9 +39,9 @@ Precondition: The user follows at least one other user
 Post-condition: The user will be shown a list of habits that the people they are following have created, ordered by participant identifier then habit title.  
 
 Flow: 
-2. The system will go through all of the users that the user followed and keep track of their created habits
-3. The system will sort the habits by the name of the user who created them, and then by the habit title
-4. The system displays the sorted collection
+1. The system will go through all of the users that the user followed and keep track of their created habits
+1. The system will sort the habits by the name of the user who created them, and then by the habit title
+1. The system displays the sorted collection
 
 Exceptions:  
 3. If there are no habits from any of the followed users  
