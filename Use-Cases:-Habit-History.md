@@ -25,7 +25,7 @@ Flow:
 
 Exception:
 
-	1.  Screen will empty if there is no any history of habits.
+1.  Screen will empty if there is no any history of habits.
 
 
 ***
@@ -58,7 +58,7 @@ Flow:
 
 04.03.01:
 
-	Use Case Name: HabitFilterByComment
+Use Case Name: HabitFilterByComment
 
 Primary Actors: User
 
@@ -79,9 +79,9 @@ Flow:
 
 3. Call adapter and show on screen.
 
-	Exceptions:
+Exceptions:
 
-	1.  We need to check the number of words that user inputs. If there is more than one word, we should block every single input from user.
+1.  We need to check the number of words that user inputs. If there is more than one word, we should block every single input from user.
 
-	2. If we cannot find the match results, the screen will show notice ‘cannot find matching habits’. Then, under the search area, all input from the user should be deleted. The screen should show all habits history sorted by date.
+2. If we cannot find the match results, the screen will show notice ‘cannot find matching habits’. Then, under the search area, all input from the user should be deleted. The screen should show all habits history sorted by date.
 
