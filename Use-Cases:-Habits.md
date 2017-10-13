@@ -47,7 +47,7 @@ Use Case Name: ViewHabitDetails
 Primary Actors: User  
 Goal: View details about a habit.  
 Trigger: The user selects a habit from the list containing them.  
-Precondition: The user knows what habit they want to view details about.  
+Precondition: The user is connected to the internet  
 Post-condition: The user will be shown details about the habit.  
 
 Flow:  
