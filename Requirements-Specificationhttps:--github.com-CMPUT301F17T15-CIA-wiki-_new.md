@@ -100,16 +100,16 @@ The user can view a list of the habit statuses of the participants they are gran
 # [Geolocation and Maps](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Geolocation-and-Maps)
 
 US 06.01.01  
-When the user creates or edits a habit event, they have the option of attaching their current location to it.  
+When the user creates or edits a habit event, they have the option of attaching their current location to it. The user can open google maps or equivalent software within the app, and click current location icon to pinpoint their position in the map, and then press confirm to attach location and map view to their habit event.
 
 US 06.02.01  
-The user can see a map of the habit events (that have locations) from their own habit history list. Events filtered out from their habit history will not appear on the map either.  
+The user can see a map of the habit events (that have locations) from their own habit history list. Events filtered out from their habit history will not appear on the map either. In habit history, user can see all information related to habits they inputted including a map of their location of the habit they selected to view.  
 
 US 06.03.01  
-The user can view a map of the recent habit events (that have locations) from participants that they are following.  
+The user can view a map of the recent habit events (that have locations) from participants that they are following. If the User's follower added a map-view of their location, the user can see their followers habit including the location of their habit in a map. 
 
 US 06.04.01  
-The user can highlight habit events created by them or by participants they are following that are within 5 km of their current location on Earth.  
+The user can highlight habit events created by them or by participants they are following that are within 5 km of their current location on Earth. In the followers section, users can select to highlight or acknowledge theirs or their followers habit if they are within 5km of each each other, therefore the users can notice if their followers are nearby 
 
 # [Offline Behavior](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Offline-Behavior)
 
