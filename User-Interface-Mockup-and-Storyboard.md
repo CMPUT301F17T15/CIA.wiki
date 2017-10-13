@@ -22,4 +22,9 @@ Habit Events
 ![](https://imgur.com/JipniOa.jpg)  
 Habit Events on Map  
 ![](https://imgur.com/kMDmuJJ.jpg)  
-
+User Profile  
+![](https://imgur.com/792lEZL.jpg)  
+Other Profile  
+![](https://imgur.com/nelxmzt.jpg)  
+Following  
+![](https://imgur.com/WDdb2cO.jpg)  
