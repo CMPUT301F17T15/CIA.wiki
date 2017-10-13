@@ -5,8 +5,8 @@ Goal: Create a new habit for the user to follow
 Trigger: Choose the create habit option  
 Precondition: The user knows what habit to create, and the details concerning the habit.  
 Post-condition: On success, the user will have a new habit in their list of habits. The user's entered details will be applied to the habit.  
-Extends: CreateHabitType, SetHabitDays, MaximumTitleLength, MaximumReasonLength  
-
+Extends: CreateHabitType  
+Includes: MaximumTitleLength, MaximumReasonLength, SetHabitDays  
 
 Flow:  
 1. User selects create habit option  
@@ -28,6 +28,7 @@ Goal: To set what days of the week the habit should occur on
 Trigger: The user wants to set the details of a new or existing habit  
 Precondition: The user knows what days of the week the habit should occur on  
 Post-condition: On success, the habit will occur on the days the user selected.  
+Related: CreateHabit, EditHabitDetails  
 
 Flow:  
 1. The user prompts the editing of a new or existing habit.  
@@ -56,14 +57,16 @@ Flow:
 Use Case Name: EditHabitDetails  
 Primary Actors: User  
 Goal: Allow the user to change any of the details surrounding a habit.  
-Trigger: The user views the details about any of the habits they have created.  
+Trigger: The user chooses the edit details option for any of their created habits  
 Precondition: The user knows what habit they want to modify, and they know the changes they want to make.  
 Post-condition: On success, all changes made to the habit will be updated in the system.  
-Extends: SetHabitDays
+Extends: SetHabitDays, MaximumTitleLength, MaximumReasonLength  
+Includes: ViewHabitDetails  
 
 Flow:  
 1. User views the details of any habit  
-1. User modifies any of the details surrounding the habit  
+1. User selects the edit details option  
+1. User modifies any desired details surrounding the habit  
 1. User selects the finish option to put the changes into effect.  
 1. The system updates the details about the habit to reflect the changes made.  
 
@@ -79,6 +82,7 @@ Goal: To remove a habit from the user’s list of habits
 Trigger: The user selects the delete habit option  
 Precondition: The user knows what habit they want to delete  
 Post-condition: The habit will be removed from the user’s habit list  
+Includes: ViewHabitDetails  
 
 Flow:  
 1. User views the details about a habit  
@@ -92,7 +96,7 @@ Goal: To limit the length of the title of any habit
 Trigger: The user is setting the title of a habit  
 Precondition: The user knows what title they want to select  
 Post-condition: The length of the title is no more than 20 characters.
-Related: MaximumReasonLength
+Related: MaximumReasonLength  
 
 Flow:  
 1. The user inputs their title
@@ -104,7 +108,8 @@ Primary Actors: User
 Goal: To limit the length of the reason of any habit  
 Trigger: The user is setting the reason of a habit  
 Precondition: The user knows what reason they want to select  
-Post-condition: The length of the reason is no more than 30 characters.
+Post-condition: The length of the reason is no more than 30 characters.  
+Related:  MaximumTitleLength
 
 Flow:  
 1. The user inputs their reason
