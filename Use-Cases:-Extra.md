@@ -12,7 +12,7 @@ Flow:
 
 ***
 
-08.02.01: 
+08.02.01:  
 Use Case Name: ViewOverallRankings  
 Primary Actors: User  
 Goal: To display a ranking of all users of the application sorted based on their "habit points" score.  
