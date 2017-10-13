@@ -3,7 +3,7 @@ Use Case Name: CreateHabit
 Primary Actors: User  
 Goal: Create a new habit for the user to follow  
 Trigger: The user selects the create habit option  
-Precondition: The user knows what habit to create, and the details concerning the habit.  
+Precondition: The user knows the details concerning the habit.  
 Post-condition: On success, the user will have a new habit in their list of habits. The user's entered details will be applied to the habit.  
 Extends: CreateHabitType  
 Includes: MaximumTitleLength, MaximumReasonLength, SetHabitDays  
@@ -15,9 +15,12 @@ Flow:
 4. The system adds the new habit to the user’s list of habits  
 
 Exceptions:  
-3. If the user has not selected any days that the habit will occur on  
-3.1 System displays an error  
-3.2 System returns to step 1  
+3.1 If the user has not selected any days that the habit will occur on  
+3.1.1 The system displays an error message  
+3.1.2 The system returns to step 1  
+3.2 If the user is not connected to the internet  
+3.2.1 The system displays a connection error message  
+3.2.2 The system returns to step 1  
 
 ***
 01.02.01:  
@@ -55,7 +58,7 @@ Use Case Name: EditHabitDetails
 Primary Actors: User  
 Goal: Allow the user to change any of the details surrounding a habit.  
 Trigger: The user chooses the edit details option for any of their created habits  
-Precondition: The user is viewing the habit they want to modify, and they know the changes they want to make.  
+Precondition: The user is connected to the internet, and they know the changes they want to make to the habit.  
 Post-condition: On success, all changes made to the habit will be updated in the system.  
 Extends: SetHabitDays, MaximumTitleLength, MaximumReasonLength  
 Includes: ViewHabitDetails  
@@ -75,7 +78,7 @@ Use Case Name: DeleteHabit
 Primary Actors: User  
 Goal: To remove a habit from the user’s list of habits  
 Trigger: The user selects the delete habit option  
-Precondition: The user knows what habit they want to delete  
+Precondition: The user is connected to the internet  
 Post-condition: The habit will be removed from the user’s habit list  
 Includes: ViewHabitDetails  
 
@@ -112,7 +115,7 @@ Use Case Name: ViewTodaysHabits
 Primary Actors: User  
 Goal: To show the user all the habits they need to do today  
 Trigger: The user selects the View Daily Habits option  
-Precondition: The user has habits that must be done today  
+Precondition: The user is connected to the internet  
 Post-condition: The user is given a list of habits they must complete today  
 
 Flow:  
@@ -129,7 +132,7 @@ Use Case Name: ViewHabitStatus
 Primary Actors: User  
 Goal: To show the user details about how closely they are following a habit  
 Trigger: The user selects the view statistics option when viewing details about a habit  
-Precondition: The user knows what habit they want to view details about  
+Precondition: The user is connected to the internet  
 Post-condition: The user is shown a visual and statistical status indicator that illustrates how closely they are following the habit.  
 Includes: ViewHabitDetails  
 
