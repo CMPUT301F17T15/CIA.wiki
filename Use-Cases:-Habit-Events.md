@@ -45,7 +45,7 @@ Use Case Name: ViewHabitEvent
 Primary Actors: User  
 Goal: User can view the details of a selected habit event  
 Trigger: User selects the habit event they want to view  
-Precondition: None  
+Precondition: The user is connected to the internet  
 Post-condition: The user is shown the details of the selected habit event  
 Related: ViewHabitHistory  
 
@@ -87,7 +87,7 @@ Use Case Name: StorePhoto
 Primary Actors: User  
 Goal: Allow the user to store any image in the system, with a size under 65536 bytes  
 Trigger: User picks an image to upload into the system  
-Precondition: The selected image has a valid format that is supported by the system  
+Precondition: The user is connected to the internet, and the selected image has a valid format that is supported by the system  
 Post-condition: On success, the image will be stored into the system as is. Otherwise, the photo will be resized to be under 65536 bytes  
 Related: AddHabitEventPhoto  
 
