@@ -15,4 +15,4 @@ Flow:
 Exceptions:  
 2.  If the user chose a name that is already being used by another profile  
 2.1 The system will display an error  
-2.2 The system returns to step 2  
+2.2 The system returns to step 1
