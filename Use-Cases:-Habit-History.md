@@ -18,11 +18,11 @@ Flow:
 
 Use Case Name: HabitFilterByType  
 Primary Actors: User  
-Goal: Only habit events falling under a user-specified habit will be displayed in the user's own habit history
-Trigger: User selects the filter by habit option in their habit history
-Precondition: The user has created at least one habit
-Post-condition: The only habits visible in the user's habit history will be the ones falling under the filter habit the user chose
-Includes: ViewHabitHistory
+Goal: Only habit events falling under a user-specified habit will be displayed in the user's own habit history  
+Trigger: User selects the filter by habit option in their habit history  
+Precondition: The user has created at least one habit  
+Post-condition: The only habits visible in the user's habit history will be the ones falling under the filter habit the user chose  
+Includes: ViewHabitHistory  
 
 Flow:  
 1. The system displays all of the habits the user has created
