@@ -24,7 +24,7 @@ The user should be able to choose an option that shows them whatever habits they
 US 01.08.01  
 When the user views the details of a habit, they will be shown a progress bar showing the ratio between how many times they followed the habit and how many times they should have followed it. There will also be showed a percentage based on the ratio. They will also be given a count of how many times they have completed it, and how many times they should have completed it.  
 
-# Habit Events
+# [Habit Events](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Habit-Events)
 
 US 02.01.01  
 When a user successfully completes a habit on time, a new habit event will be added to their habit history.  
