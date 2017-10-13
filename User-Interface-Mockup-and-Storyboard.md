@@ -87,4 +87,4 @@
 # **Storyboard**  
 ### Direction marked by arrow.  
 ### Red box is where clicked.  
-![](https://imgur.com/26ypIYT.jpg)
+![](https://imgur.com/TplzAgK.jpg)  
