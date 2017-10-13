@@ -5,7 +5,7 @@ Use Case Name: RequestFollow
 Primary Actors: User (Follower), Followee (user being followed)  
 Goal: The user requests to follow another user  
 Trigger: User selects the follow option in another user's profile  
-Precondition: The user knows who they want to follow, and the two users are not the same  
+Precondition: The follower must be connected to the internet, and the follower and followee are not the same user.   
 Post-condition: The followee is sent a message notifying them that the follower has requested to follow them  
 
 Flow: 
@@ -19,7 +19,7 @@ Use Case Name: RespondToFollowRequest
 Primary Actors: User (Followee), Follower  
 Goal: User grants another user permission to follow the statuses of all of their habits  
 Trigger: The user selects a follow request to respond to  
-Precondition: The follower sends the followee a follow request  
+Precondition: The followee is connected to the internet  
 Post-condition: The follower can now see the statuses of all of the followee's habits, and for each of the folowee's habits, they are able to see the most recent event.  
 Related: RequestFollow
 
@@ -44,5 +44,7 @@ Flow:
 1. The system displays the sorted collection
 
 Exceptions:  
+1. If the user is not connected to the internet  
+1.1 They will be shown an empty list  
 3. If there are no habits from any of the followed users  
 3.1 A notification is displayed informing the user no habits were found  
