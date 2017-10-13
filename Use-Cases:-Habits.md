@@ -9,7 +9,7 @@ Extends: CreateHabitType
 Includes: MaximumTitleLength, MaximumReasonLength, SetHabitDays  
 
 Flow:  
-2. User is shown a screen where they can enter the habit details  
+1. User is shown a screen where they can enter the habit details  
 2. User enters in the details of the habit  
 3. User selects the finish option  
 4. The system adds the new habit to the user’s list of habits  
@@ -30,9 +30,9 @@ Post-condition: On success, the habit will occur on the days the user selected.
 Related: CreateHabit, EditHabitDetails  
 
 Flow:  
-2. The user selects what days of the week the habit should occur on.  
-3. The user selects the finish option.  
-4. System sets the days of the week the habit should occur on to what the user picked.  
+1. The user selects what days of the week the habit should occur on.  
+1. The user selects the finish option.  
+1. System sets the days of the week the habit should occur on to what the user picked.  
 
 Exceptions:  
 2. If the user has not selected any days  
