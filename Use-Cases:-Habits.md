@@ -4,14 +4,22 @@ Primary Actors: User
 Goal: Create a new habit for the user to follow  
 Trigger: Choose the create habit option  
 Precondition: The user knows what habit to create, and the details concerning the habit.  
-Post-condition: The user will have a new habit in their list of habits.  
-Extends: CreateHabitType  
+Post-condition: On success, the user will have a new habit in their list of habits. The user's entered details will be applied to the habit.  
+Extends: CreateHabitType, SetHabitDays, MaximumTitleLength, MaximumReasonLength  
+
 
 Flow:  
 1. User selects create habit option  
+2. User is shown a screen where they can enter the habit details  
 2. User enters in the details of the habit  
 3. User selects the finish option  
 4. The system adds the new habit to the user’s list of habits  
+
+Exceptions:
+4. If the user has not selected any days that the habit will occur on  
+4.1 System displays an error  
+4.2 System returns to step 2  
+
 ***
 01.02.01:  
 Use Case Name: SetHabitDays  
