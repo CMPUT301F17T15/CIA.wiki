@@ -6,7 +6,7 @@ Primary Actors: User (Follower), Followee (user being followed)
 Goal: The user requests to follow another user  
 Trigger: User selects the follow option in another user's profile  
 Precondition: The user knows who they want to follow, and the two users are not the same  
-Post-condition: User can send the request of following. That user could see it and choose to allow or not.  
+Post-condition: The followee is sent a message notifying them that the follower has requested to follow them  
 
 Flow: 
 1. User is shown the profile of a different user
@@ -44,22 +44,15 @@ Exceptions:
 ***
 05.03.01:
 
-Use Case Name: ViewOthersStatuses  
+Use Case Name: ViewFollowedStatus  
 Primary Actors: User  
 Goal: User can view habit statuses from the participants that user follows as a list  
-Trigger: User goes into profile page  
+Trigger: User selects the view habits from followed users option  
 Precondition: User has at least one person to follow  
-Post-condition: The list of habits will show on user’s profile page, with the order of participant identifier then habit title.  
+Post-condition: The user will be shown a list of habits that the people they are following have created, ordered by participant identifier then habit title.  
 
 Flow: 
-1. User goes into profile page.
-2. System will go through the the person that user followed to collect the data about recent habits.
-3. Then, we have a list of all habits ID. We need to sort it by the order of participant identifier.
-4. We have some sublists for each participant identifier. Then, we sort each sublist by habit title.
-5. We input the list data into ListView and call adapter. The habits will show on screen.
-
-Exception:
-
-1. We need to check if nobody is followed by user. If so, we can skip this step.
-2. Internet checking. We need to make sure user connects Internet. If not, ListView will show ‘you are offline’.
-
+1. User selects view habits from followed users option
+2. The system will go through all of the users that the user followed and keep track of their created habits
+3. The system will sort the habits by the name of the user who created them, and then by the habit title
+4. The system displays the sorted collection
