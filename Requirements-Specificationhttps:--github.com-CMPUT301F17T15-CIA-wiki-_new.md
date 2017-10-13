@@ -27,7 +27,7 @@ When the user views the details of a habit, they will be shown a progress bar sh
 # [Habit Events](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Habit-Events)
 
 US 02.01.01  
-When a user successfully completes a habit on time, a new habit event will be added to their habit history.  
+When a user successfully completes a habit on time, a new habit event as they finish will be added to their habit history.  
 
 US 02.02.01  
 When a user creates or edits a habit event, it can be given an optional comment of at most 20 characters.  
@@ -36,16 +36,16 @@ US 02.03.01
 A user can choose a photograph and assign it to a new or existing habit event.   
 
 US 02.04.01  
-A user can select a habit event and view the details surrounding the event, such as the photograph and comment.  
+A user can select a exsiting habit event from habit history, and view the details surrounding the event, such as the photograph and comment.  
 
 US 02.05.01  
-The user can select a habit event and edit details around it.  
+The user can select a habit event and edit details around it such as the photograph and comment.  
 
 US 02.06.01  
 The user can select a habit event and delete it from the system.  
 
 US 02.07.01  
-Any photographic image the user chooses to include as part of a habit event must be under 65536 bytes.  
+Any photographic image the user chooses and upload to include as part of a habit event must be under 65536 bytes.  
 
 # [Profile](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Profile)
 
