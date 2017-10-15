@@ -1,1 +1,1 @@
-![](https://github.com/amalik2/CIA/blob/master/ClassDiagram.png)
+![](https://github.com/amalik2/CIA/blob/master/docs/ClassDiagram.png)
