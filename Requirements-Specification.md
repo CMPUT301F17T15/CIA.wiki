@@ -1,4 +1,4 @@
-# [Habits](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Habits)
+# [Habits](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases-1:-Habits)
 
 US 01.01.01  
 The user should be able to create a new habit instance by clicking on a button, allowing them to give it a brief title, reason, and a date to start the habit using a create habit activity.  
@@ -24,7 +24,7 @@ The user should be able to choose an option that shows them whatever habits they
 US 01.08.01  
 When the user views the details of a habit, they will be shown a progress bar showing the ratio between how many times they followed the habit and how many times they should have followed it. There will also be showed a percentage based on the ratio. They will also be given a count of how many times they have completed it, and how many times they should have completed it.  
 
-# [Habit Events](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Habit-Events)
+# [Habit Events](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases-2:-Habit-Events)
 
 US 02.01.01  
 When a user successfully completes a habit on time, a new habit event as they finish will be added to their habit history.  
@@ -52,12 +52,12 @@ The user can select a habit event and delete it from the system.
 US 02.07.01  
 Any photographic image the user chooses and upload to include as part of a habit event must be under 65536 bytes.  
 
-# [Profile](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Profile)
+# [Profile](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases-3:-Profile)
 
 US 03.01.01  
 When the application starts, the user can click on a button that lets them create a new profile. They will be taken to a screen where they will be able to pick a unique username.  
 
-# [Habit History](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Habit-History)
+# [Habit History](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases-4:-Habit-History)
 
 US 04.01.01  
 The user can view the list of habit events they have have successfully completed, as well as the habits that they have failed to complete on time sorted in reverse chronological order. 
@@ -77,7 +77,7 @@ When the user is viewing their habit history list, they can filter it to show on
 * User inputs a phrase in an input box
 * All habit events with a comment that does not include that phrase will not be displayed in their habit history
 
-# [Habit Following and Sharing](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Habit-Following-and-Sharing)
+# [Habit Following and Sharing](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases-5:-Habit-Following-and-Sharing)
 
 US 05.01.01  
 The user can request to follow any other user, allowing them to see the statuses of all their habits, and follow for each of their habits, its most recent event.  
@@ -95,7 +95,7 @@ When the user receives a follow request from another user, they can grant anothe
 US 05.03.01  
 The user can view a list of the habit statuses of the participants they are granted to follow, ordered by participant identifier then habit title.  
 
-# [Geolocation and Maps](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Geolocation-and-Maps)
+# [Geolocation and Maps](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases-6:-Geolocation-and-Maps)
 
 US 06.01.01  
 When the user creates or edits a habit event, they have the option of attaching their current location to it. The user can open google maps or equivalent software within the app, and click current location icon to pinpoint their position in the map, and then press confirm to attach location and map view to their habit event.
@@ -109,12 +109,12 @@ The user can view a map of the recent habit events (that have locations) from pa
 US 06.04.01  
 The user can highlight habit events created by them or by participants they are following that are within 5 km of their current location on Earth. In the followers section, users can select to highlight or acknowledge theirs or their followers habit if they are within 5km of each each other, therefore the users can notice if their followers are nearby 
 
-# [Offline Behavior](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Offline-Behavior)
+# [Offline Behavior](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases-7:-Offline-Behavior)
 
 US 07.01.01  
 When the user adds, edits, or deletes a habit event, there will be a check to make sure they are online. If they are offline, the application will add the event to a queue of pending events that will all be added when the user goes back online.  
 
-# [Extra](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases:-Extra)
+# [Extra](https://github.com/CMPUT301F17T15/CIA/wiki/Use-Cases-8:-Extra)
 
 US 08.01.01  
 Each user is part of a global ranking where their position is determined by how many weeks in a row they have completed 100% of their created habits. This score is known as "power points", and they reset on any week where the user missed a habit. They can view the ranking list by pressing a button. In the ranking, each user’s name and rank will be displayed. Their score each week is increased by a number based on how many habits they have created.  
