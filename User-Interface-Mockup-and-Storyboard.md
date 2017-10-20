@@ -69,7 +69,7 @@
 * This is the map showing all the habit events.  
 * It could be sorted by keyword or habit type.  
 ### **User Profile**  
-![](https://imgur.com/792lEZL.jpg)  
+![](https://imgur.com/Mo2XnA5.jpg)  
 * This is the user profile page.  
 * Information(name/intro/selfe) can be edited by clicking the "Edit" button.  
 * Also showing how many people are following the user and how many the user is following.  
