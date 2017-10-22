@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F17T15/CIA/blob/master/docs/ClassDiagram.png)
+![](https://github.com/CMPUT301F17T15/CIA/blob/master/doc/ClassDiagram.png)
