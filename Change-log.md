@@ -1,6 +1,6 @@
 October 23, 2017 - Dinesh Khatwani
-adding unit test for Geolocation test unit  
-adding new Geolocation class under model
+1. adding unit test for Geolocation test unit  
+2. adding new Geolocation class under model
 
 October 22, 2017 - Tinghui Wang  
 adding unit test for Profile and request  
