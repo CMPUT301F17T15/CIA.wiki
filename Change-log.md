@@ -1,3 +1,7 @@
+October 22, 2017 - Jessica Prieto
+- Changed the format for the image in HabitEvent (from the android object Image to a base64encoded string format)
+- Finished the test for the HabitEvent model
+
 October 21, 2017 - Shipin Guan  
 Finished adding unit testing for class Habit  
 Adding One dummy test constructor for class Habit  
