@@ -1,6 +1,12 @@
 October 22, 2017 - Jessica Prieto
 - Changed the format for the image in HabitEvent (from the android object Image to a base64encoded string format)
-- Finished the test for the HabitEvent model
+- Finished the test for the HabitEvent model  
+  
+  
+October 22, 2017 - Tinghui Wang  
+adding unit test for Profile and request  
+adding a new class request to control user's request.  
+  
 
 October 21, 2017 - Shipin Guan  
 Finished adding unit testing for class Habit  
@@ -14,4 +20,3 @@ Adding test class for habit history
 
 October 19, 2017 - Adil Malik  
 Improved UML diagram to increase detail and begin on View + Controller classes  
-
