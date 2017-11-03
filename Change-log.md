@@ -1,3 +1,8 @@
+November 2, 2017 - Adil Malik  
+Removed pointless unit tests  
+More detailed unit tests  
+Added elastic search utility functions  
+
 October 23, 2017 - Dinesh Khatwani
 1. adding unit test for Geolocation test unit  
 2. adding new Geolocation class under model
