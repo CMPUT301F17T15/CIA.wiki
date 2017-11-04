@@ -1,4 +1,5 @@
 03.01.01:  
+User Story: As a participant, I want to be uniquely identifiable. (US 03.01.01)  
 Use Case Name: CreateProfile  
 Primary Actors: User  
 Goal: To allow the user to have a uniquely identifiable profile  
