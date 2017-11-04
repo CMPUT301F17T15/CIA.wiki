@@ -25,6 +25,7 @@ Exceptions:
 
 ***
 01.02.01:  
+User Story: As a participant, I want a habit to have a plan for what days of the week it should regularly occur. (US 01.02.01)  
 Use Case Name: SetHabitDays  
 Primary Actors: User  
 Goal: To set what days of the week the habit should occur on  
@@ -44,6 +45,7 @@ Exceptions:
 2.2 System returns to step 1  
 ***
 01.03.01:  
+User Story: As a participant, I want to view a given habit and its details. (US 01.03.01)  
 Use Case Name: ViewHabitDetails  
 Primary Actors: User  
 Goal: View details about a habit.  
@@ -55,6 +57,7 @@ Flow:
 1. The system displays details about the selected habit.  
 ***
 01.04.01:  
+User Story: As a participant, I want to edit the details of a habit of mine. (US 01.04.01)  
 Use Case Name: EditHabitDetails  
 Primary Actors: User  
 Goal: Allow the user to change any of the details surrounding a habit.  
@@ -75,6 +78,7 @@ Exceptions:
 2.2 The system returns to step 1  
 ***
 01.05.01:  
+User Story: As a participant, I want to delete a habit of mine. (US 01.05.01)  
 Use Case Name: DeleteHabit  
 Primary Actors: User  
 Goal: To remove a habit from the user’s list of habits  
@@ -87,7 +91,8 @@ Flow:
 1. The system removes the habit from the user’s list of habits  
 2. The system displays the page the user was previously on  
 ***
-01.06.01 (01.06.01 Part 1):  
+01.06.01:  
+User Story: As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters. (US 01.06.01)  
 Use Case Name: MaximumTitleLength  
 Primary Actors: User  
 Goal: To limit the length of the title of any habit  
@@ -99,7 +104,8 @@ Related: MaximumReasonLength
 Flow:  
 1. The user inputs their title, and the controller verifies their entry is no longer than 20 characters
 ***
-01.06.02 (01.06.01 Part 2):  
+01.06.02:  
+User Story: As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters. (US 01.06.01)  
 Use Case Name: MaximumReasonLength  
 Primary Actors: User  
 Goal: To limit the length of the reason of any habit  
@@ -112,6 +118,7 @@ Flow:
 1. The user inputs their reason, and the controller verifies their entry is no longer than 30 characters
 ***
 01.07.01:  
+User Story: As a participant, I want to see what habits I need to do today. (US 01.07.01)  
 Use Case Name: ViewTodaysHabits  
 Primary Actors: User  
 Goal: To show the user all the habits they need to do today  
@@ -129,6 +136,7 @@ Exceptions:
 
 ***
 01.08.01:  
+User Story: As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan. (US 01.08.01)  
 Use Case Name: ViewHabitStatus  
 Primary Actors: User  
 Goal: To show the user details about how closely they are following a habit  
