@@ -1,4 +1,5 @@
 01.01.01:  
+User Story: As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start (US 01.01.01)  
 Use Case Name: CreateHabit  
 Primary Actors: User  
 Goal: Create a new habit for the user to follow  
