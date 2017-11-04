@@ -1,4 +1,5 @@
 02.01.01:  
+User Story: As a participant, I want to add a habit event to my habit history when I have done a habit as planned. (US 02.01.01)  
 Use Case Name: CreateHabitEvent  
 Primary Actors: User  
 Goal: Allow the user to add a habit event to their habit history  
@@ -13,6 +14,7 @@ Flow:
 
 ***
 02.02.01:  
+User Story: As a participant, I want a habit event to have an optional comment of no more than 20 characters. (US 02.02.01)  
 Use Case Name: SetHabitEventComment  
 Primary Actors: User  
 Goal: Allow the user to add some optional comment of at most 20 characters to a habit event  
@@ -27,6 +29,7 @@ Flow:
 
 ***
 02.03.01:  
+User Story: As a participant, I want a habit event to have an optional photograph to record what happened. (US 02.03.01)  
 Use Case Name: AddHabitEventPhoto  
 Primary Actors: User  
 Goal: Allow the user to add an optional photo to a habit event  
@@ -41,6 +44,7 @@ Flow:
 
 ***
 02.04.01:  
+User Story: As a participant, I want to view a given habit event and all its available details. (US 02.04.01)  
 Use Case Name: ViewHabitEvent  
 Primary Actors: User  
 Goal: User can view the details of a selected habit event  
@@ -55,6 +59,7 @@ Flow:
 
 ***
 02.05.01:  
+User Story: As a participant, I want to edit the details of a habit event of mine. (US 02.05.01)  
 Use Case Name: EditHabitEvent  
 Primary Actors: User  
 Goal: The user is able to edit the selected habit event in their own habit history  
@@ -71,6 +76,7 @@ Flow:
 
 ***
 02.06.01:  
+User Story: As a participant, I want to delete a habit event of mine. (US 02.06.01)  
 Use Case Name: DeleteHabitEvent  
 Primary Actors: User  
 Goal: Allow the user to delete a habit event in their own habit history  
@@ -84,6 +90,7 @@ Flow:
 
 ***
 02.07.01  
+User Story: As a system administrator, I want the storage for each photographic image to be under 65536 bytes. (US 02.07.01)  
 Use Case Name: StorePhoto  
 Primary Actors: User  
 Goal: Allow the user to store any image in the system, with a size under 65536 bytes  
