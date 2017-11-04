@@ -1,5 +1,6 @@
 06.01.01:  
 Use Case Name: AttachLocation  
+User Story: As a participant, I want to optionally attach my current location to a habit event. (US 06.01.01)  
 Primary Actors: User  
 Goal: User can attach their location to a habit event  
 Trigger: User selects the attach location option when editing or creating a habit event  
@@ -19,6 +20,7 @@ Exception
 
 06.02.01:  
 Use Case Name: ViewHistoryMap  
+User Story: As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list. (US 06.02.01)  
 Primary Actors: User  
 Goal: The user can view the locations of all habits in their filtered habit history on a map  
 Trigger: User selects the view map option when viewing their habit history  
@@ -33,6 +35,7 @@ Flow:
 ***
 06.03.01:  
 Use Case Name: ViewFollowedEventsMap  
+User Story: As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following. (US 06.03.01)  
 Primary Actors: Follower  
 Goal: The follower can view the locations of all recent events from users they are following  
 Trigger: The follower selects the map option when viewing the recent events from followed users list  
@@ -47,6 +50,7 @@ Flow:
 ***
 06.04.01:  
 Use Case Name: ViewNearbyEventsMap  
+User Story: As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location. (US 06.04.01)  
 Primary Actors: Follower  
 Goal: View all nearby events from the follower and the users they are following within 5km of their current location  
 Trigger: The follower selects the view nearby events option  
