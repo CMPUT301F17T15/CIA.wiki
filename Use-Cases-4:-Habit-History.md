@@ -1,6 +1,7 @@
 04.01.01:
 
 Use Case Name: ViewHabitHistory  
+User Story: As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first). (US 04.01.01)  
 Primary Actors: User  
 Goal: Display the user's habit history, sorted in reverse chronological order (the most recent one will be first)  
 Trigger: User selects the view habit history option  
@@ -17,6 +18,7 @@ Flow:
 04.02.01: 
 
 Use Case Name: HabitFilterByType  
+User Story: As a participant, I want to filter my habit history list to show only a particular type of habit. (US 04.02.01)  
 Primary Actors: User  
 Goal: Only habit events falling under a user-specified habit will be displayed in the user's own habit history  
 Trigger: User selects the filter by habit option in their habit history  
@@ -36,6 +38,7 @@ Flow:
 04.03.01:
 
 Use Case Name: HabitFilterByComment  
+User Story: As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word. (US 04.03.01)  
 Primary Actors: User  
 Goal: Only habit events that have a comment that contains some user-specified text will be shown  
 Trigger: User selects the filter by phrase input box in their habit history  
