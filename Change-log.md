@@ -1,4 +1,4 @@
-November 3, 2017 - Adil Malik  
+November 4, 2017 - Adil Malik  
 Addressed feedback by adding User Story IDs + descriptions in use case descriptions  
 
 November 2, 2017 - Adil Malik  
