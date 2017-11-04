@@ -2,6 +2,7 @@
 05.01.01: 
 
 Use Case Name: RequestFollow  
+User Story: As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event. (US 05.01.01)  
 Primary Actors: User (Follower), Followee (user being followed)  
 Goal: The user requests to follow another user  
 Trigger: User selects the follow option in another user's profile  
@@ -16,6 +17,7 @@ Flow:
 05.02.01:
 
 Use Case Name: RespondToFollowRequest  
+User Story: As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event. (US 05.02.01)  
 Primary Actors: User (Followee), Follower  
 Goal: User grants another user permission to follow the statuses of all of their habits  
 Trigger: The user selects a follow request to respond to  
@@ -32,6 +34,7 @@ Flow:
 05.03.01:
 
 Use Case Name: ViewFollowedStatus  
+User Story: As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title. (US 05.03.01)  
 Primary Actors: User  
 Goal: User can view habit statuses from the participants that user follows as a list  
 Trigger: User selects the view habits from followed users option  
