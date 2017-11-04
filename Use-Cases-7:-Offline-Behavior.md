@@ -1,5 +1,6 @@
 07.01.01:  
 Use Case Name: HabitEventActivity  
+User Story: As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity. (US 07.01.01)  
 Primary Actors: User  
 Goal: To allow the user to perform an event-related activity that does not become visible by others until the user is online.  
 Trigger: The user adds, edits, or deletes a habit event.  
