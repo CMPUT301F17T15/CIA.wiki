@@ -1,3 +1,9 @@
+November 4, 2017 - Jessica Prieto
+* Created the CreateHabitActivity and CreateHabitController
+* built the first draft of the UI (layout/activity_create_habit.xml) with the basic functionalities tied to the CreateHabitActivity Class
+ * adding a new habit by letting user input title and reason as well as choose the date via a dialog and choosing the frequency dates
+* successfully tested adding a habit to ElasticSearch
+
 November 4, 2017 - Adil Malik  
 Addressed feedback by adding User Story IDs + descriptions in use case descriptions  
 
