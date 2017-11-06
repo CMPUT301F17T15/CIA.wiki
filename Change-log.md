@@ -1,3 +1,8 @@
+November 5, 2017 - Adil Malik  
+Addressed feedback by making notes on UML diagram  
+Serialization + ElasticSearch saving/retrieval improvements  
+Fixed home page loading the wrong layout  
+
 November 4, 2017 - Jessica Prieto
 * Created the CreateHabitActivity and CreateHabitController
 * built the first draft of the UI (layout/activity_create_habit.xml) with the basic functionalities tied to the CreateHabitActivity Class
