@@ -1,3 +1,10 @@
+November 7, 2017 --Shipin Guan  
+Adding basic UI for Home Page  
+Adding Expandable listview for Habit type  
+Adding Checkable listview for Habits  
+Menu ready for every activity  
+Home_page header-less  
+
 November 6, 2017 - Adil Malik  
 ElasticSearch search by parameters completed  
 
