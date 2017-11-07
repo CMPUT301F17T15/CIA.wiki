@@ -1,3 +1,6 @@
+November 6, 2017 - Adil Malik  
+ElasticSearch search by parameters completed  
+
 November 5, 2017 - Adil Malik  
 Addressed feedback by making notes on UML diagram  
 Serialization + ElasticSearch saving/retrieval improvements  
