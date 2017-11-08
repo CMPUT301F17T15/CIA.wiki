@@ -1,13 +1,19 @@
+November 8, 2017 --Shipin Guan  
+link menu to activity,  
+ link new button to create habit activity,  
+ add skeleton habit view activity,  
+ add skeleton statistic activity.  
+  
 November 7, 2017 --Shipin Guan  
 Adding basic UI for Home Page  
 Adding Expandable listview for Habit type  
 Adding Checkable listview for Habits  
 Menu ready for every activity  
 Home_page header-less  
-
+  
 November 6, 2017 - Adil Malik  
 ElasticSearch search by parameters completed  
-
+  
 November 5, 2017 - Adil Malik  
 Addressed feedback by making notes on UML diagram  
 Serialization + ElasticSearch saving/retrieval improvements  
