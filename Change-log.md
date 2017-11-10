@@ -1,3 +1,9 @@
+November 10, 2017 -- Shipin Guan  
+A new data structure used(hashmap) for organized expandable list view.  
+Load/save habit now work fine.  
+Habit class now implement serializable for intent object.  
+Fix conflicts.  
+
 November 8, 2017 --Shipin Guan  
 link menu to activity,  
  link new button to create habit activity,  
