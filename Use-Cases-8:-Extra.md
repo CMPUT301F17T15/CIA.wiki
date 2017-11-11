@@ -51,3 +51,38 @@ Exceptions:
 2.2.1 The system displays a connection error message  
 
 ***
+08.04.01:  
+Use Case Name: SendMessageToFollowing
+Use Case: US 08.04.01  
+Primary Actors: Follower, Followee  
+Goal: To allow the follower to send a message to a followee  
+Trigger: The user selects the send message option when viewing a followee's profile  
+Precondition: The user is connected to the internet, knows the message they want to send, and the message is no more
+than 30 characters  
+Post-condition: The followee is sent the user's message  
+
+Flow:  
+1. The system prompts the user for the message they want  
+1. The follower selects the send option after entering their message  
+1. The system sends the message to the followee  
+  
+***
+
+08.05.01:  
+Use Case Name: ViewReceivedMessages  
+Use Case: US 08.05.01  
+Primary Actors: User  
+Goal: To show the user all of the messages they have received from other people  
+Trigger: The user selects the view received messages option from the menu  
+Precondition: The user is connected to the internet  
+Post-condition: The user is shown a list of all the messages other users have sent them, as well as the name of the author of each message.  
+
+Flow:  
+1. The system retrieves all the messages the user was sent
+1. The system displays all of the messages in a list, along with their author  
+
+Exceptions:  
+2. If the user was not sent any messages  
+2.1 The system displays a message indicating that the user has no messages  
+
+***
