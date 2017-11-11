@@ -124,3 +124,9 @@ Each user is part of a global overall ranking where their position is determined
 
 US 08.03.01  
 The user can create a new habit type when they are creating a new habit. Any habit they create falls a habit type.  
+
+US 08.04.01  
+The user can send messages to any person that they are following by accessing their profile.  
+
+US 08.05.01  
+The user should be able to see all of the messages that other people have sent them by accessing their own profile.  
