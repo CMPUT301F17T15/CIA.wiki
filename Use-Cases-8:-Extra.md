@@ -1,5 +1,6 @@
 08.01.01:  
 Use Case Name: ViewPowerRankings  
+Use Case: US 08.01.01  
 Primary Actors: User  
 Goal: To display a ranking of all users of the application sorted based on their "power points" score.  
 Trigger: The user selects the view power rankings option.  
@@ -14,6 +15,7 @@ Flow:
 
 08.02.01:  
 Use Case Name: ViewOverallRankings  
+Use Case: US 08.02.01  
 Primary Actors: User  
 Goal: To display a ranking of all users of the application sorted based on their "habit points" score.  
 Trigger: The user selects the view overall rankings option.  
@@ -28,6 +30,7 @@ Flow:
 
 08.03.01:  
 Use Case Name: CreateHabitType  
+Use Case: US 08.03.01  
 Primary Actors: User  
 Goal: To create a new habit type that habits can fall under.  
 Trigger: The user selects the create new habit type option.  
