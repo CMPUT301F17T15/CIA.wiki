@@ -52,7 +52,7 @@ Exceptions:
 
 ***
 08.04.01:  
-Use Case Name: SendMessageToFollowing
+Use Case Name: SendMessageToFollowing  
 Use Case: US 08.04.01  
 Primary Actors: Follower, Followee  
 Goal: To allow the follower to send a message to a followee  
