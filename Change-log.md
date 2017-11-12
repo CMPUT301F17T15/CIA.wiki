@@ -1,3 +1,6 @@
+November 12, 2017 -- Adil Malik  
+Selecting an image is now working  
+
 November 11, 2017 -- Adil Malik  
 Profile activity  
 Automatically checking off habits in "today's tasks" list  
