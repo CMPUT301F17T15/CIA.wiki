@@ -5,6 +5,8 @@ Minor issue fixed
 
 November 12, 2017 -- Adil Malik  
 Selecting an image is now working  
+Cleaner OfflineEvent implementation  
+Much cleaner UML diagram  
 
 November 11, 2017 -- Adil Malik  
 Profile activity  
