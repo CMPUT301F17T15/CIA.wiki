@@ -1,6 +1,7 @@
 November 11, 2017 -- Adil Malik  
 Profile activity  
 Automatically checking off habits in "today's tasks" list  
+Intent tests completed for login page + navigation  
 
 November 10, 2017 -- Shipin Guan  
 A new data structure used(hashmap) for organized expandable list view.  
