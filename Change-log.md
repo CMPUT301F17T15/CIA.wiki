@@ -1,3 +1,8 @@
+November 12, 2017 -- Shipin Guan  
+Create habit activity now display habit types correctly  
+User is able to create a new type if needed  
+Minor issue fixed  
+
 November 12, 2017 -- Adil Malik  
 Selecting an image is now working  
 
