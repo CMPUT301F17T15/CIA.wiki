@@ -1,3 +1,8 @@
+November 13, 2017 -- Adil Malik  
+View/Delete/Edit Habit Event  
+Corrections to Add Habit  
+Fixed incorrect intent tests  
+
 November 12, 2017 -- Shipin Guan  
 Create habit activity now display habit types correctly  
 User is able to create a new type if needed  
