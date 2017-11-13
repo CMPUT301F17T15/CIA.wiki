@@ -11,3 +11,5 @@ This project is distributed under the MIT license.
 [Robotium Solo](https://github.com/RobotiumTech/robotium): Used for testing the user interface.  
 
 [MaterialDayPicker](https://github.com/gantonious/MaterialDayPicker): Used for selecting the days of the week a habit must occur on.  
+
+[MPAndroidChart](https://github.com/PhilJay/MPAndroidChart): Used for drawing the pie chart for the statistic.  
