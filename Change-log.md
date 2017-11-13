@@ -7,6 +7,8 @@ November 12, 2017 -- Adil Malik
 Selecting an image is now working  
 Cleaner OfflineEvent implementation  
 Much cleaner UML diagram  
+Date utility functions fixed  
+Profiles now update missed events  
 
 November 11, 2017 -- Adil Malik  
 Profile activity  
