@@ -2,6 +2,9 @@ November 13, 2017 -- Adil Malik
 View/Delete/Edit Habit Event  
 Corrections to Add Habit  
 Fixed incorrect intent tests  
+Added intent tests for US1,2,3,4  
+Profiles can now have images  
+Search users activity  
 
 November 12, 2017 -- Shipin Guan  
 Create habit activity now display habit types correctly  
