@@ -1,3 +1,7 @@
+November 16, 2017 -- Adil Malik  
+Correction to last completion date method  
+Missed events now save on login  
+
 November 13, 2017 -- Adil Malik  
 View/Delete/Edit Habit Event  
 Corrections to Add Habit  
