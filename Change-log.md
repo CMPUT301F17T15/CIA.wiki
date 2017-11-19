@@ -1,3 +1,6 @@
+November 19, 2017 -- Adil Malik  
+Offline Events save  
+
 November 16, 2017 -- Adil Malik  
 Correction to last completion date method  
 Missed events now save on login  
