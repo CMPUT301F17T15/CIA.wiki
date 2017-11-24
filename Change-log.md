@@ -1,3 +1,10 @@
+November 23, 2017 -- Adil Malik  
+Changed "Return" button in most menus to be handled by the android back button  
+Updated intent tests to reflect UI changes  
+Added a superclass for activities that request the user's location  
+Completed habits in the today's tasks list can not be unchecked  
+Documentation for activity classes  
+
 November 19, 2017 -- Adil Malik  
 Offline Events save  
 
