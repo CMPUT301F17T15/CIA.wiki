@@ -1,3 +1,9 @@
+November 24, 2017 -- Adil Malik  
+Changed following system to work with the IDs of the users a profile is following  
+Updated unit tests to account for changed following system  
+Added confirmation dialog when a habit or event is being deleted  
+Sped up UI tests  
+
 November 23, 2017 -- Adil Malik  
 Changed "Return" button in most menus to be handled by the android back button  
 Updated intent tests to reflect UI changes  
