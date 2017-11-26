@@ -1,3 +1,8 @@
+November 25, 2017 -- Adil Malik  
+Added a method to get all habits of a profile's followed users  
+Return creator of a habit event's name in getFollowedHabitHistory()  
+Added unit test for profile.getFollowedHabits()  
+
 November 24, 2017 -- Adil Malik  
 Changed following system to work with the IDs of the users a profile is following  
 Updated unit tests to account for changed following system  
