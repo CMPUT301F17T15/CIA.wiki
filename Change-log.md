@@ -1,3 +1,6 @@
+November 25, 2017 -- Guanfang Dong  
+FollowHistoryActivity work now  
+
 November 25, 2017 -- Adil Malik  
 Added a method to get all habits of a profile's followed users  
 Return creator of a habit event's name in getFollowedHabitHistory()  
