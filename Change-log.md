@@ -1,3 +1,7 @@
+November 26, 2017 -- Adil Malik  
+Most UI tests are now much faster  
+Reset the ElasticSearch index to account for changes to Profile class  
+
 November 25, 2017 -- Guanfang Dong  
 FollowHistoryActivity.class works now  
 
