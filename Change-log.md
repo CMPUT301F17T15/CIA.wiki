@@ -1,5 +1,5 @@
 November 25, 2017 -- Guanfang Dong  
-FollowHistoryActivity work now  
+FollowHistoryActivity.class works now  
 
 November 25, 2017 -- Adil Malik  
 Added a method to get all habits of a profile's followed users  
