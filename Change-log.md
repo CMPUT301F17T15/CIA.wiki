@@ -1,3 +1,7 @@
+November 27, 2017 -- Adil Malik  
+Cleaner UI  
+Image unit tests corrected  
+
 November 26, 2017 -- Adil Malik  
 Most UI tests are now much faster  
 Reset the ElasticSearch index to account for changes to Profile class  
