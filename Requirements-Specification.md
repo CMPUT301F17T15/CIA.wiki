@@ -126,7 +126,7 @@ US 08.03.01
 The user can create a new habit type when they are creating a new habit. Any habit they create falls a habit type.  
 
 US 08.04.01  
-The user can send messages to any person that they are following by accessing their profile.  
+The user can select an image to upload to their profile, and have it set as their profile picture.  
 
 US 08.05.01  
-The user should be able to see all of the messages that other people have sent them by accessing their own profile.  
+Any photographic image the user chooses and upload for their profile picture must be under 65536 bytes.  
