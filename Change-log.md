@@ -1,3 +1,8 @@
+November 30, 2017 -- Shipin Guan  
+Bug fixing  
+Single habit statistic page  
+Intro video  
+  
 November 29, 2017 -- Adil Malik  
 Refactoring to eliminate Data Clumping  
 
