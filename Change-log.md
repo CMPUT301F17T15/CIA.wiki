@@ -1,3 +1,7 @@
+November 30, 2017 -- Adil Malik  
+ElasticSearch now works for queries with multiple source parameters  
+Corrected unit tests for following methods in the Profile class  
+
 November 30, 2017 -- Shipin Guan  
 Bug fixing  
 Single habit statistic page  
