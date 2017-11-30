@@ -1,3 +1,6 @@
+November 29, 2017 -- Adil Malik  
+Refactoring to eliminate Data Clumping  
+
 November 27, 2017 -- Adil Malik  
 Cleaner UI  
 Image unit tests corrected  
