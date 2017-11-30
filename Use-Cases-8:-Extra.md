@@ -52,37 +52,17 @@ Exceptions:
 
 ***
 08.04.01:  
-Use Case Name: SendMessageToFollowing  
+Use Case Name: SelectUserImage  
 Use Case: US 08.04.01  
-Primary Actors: Follower, Followee  
-Goal: To allow the follower to send a message to a followee  
-Trigger: The user selects the send message option when viewing a followee's profile  
-Precondition: The user is connected to the internet, knows the message they want to send, and the message is no more
-than 30 characters  
-Post-condition: The followee is sent the user's message  
-
-Flow:  
-1. The system prompts the user for the message they want  
-1. The follower selects the send option after entering their message  
-1. The system sends the message to the followee  
-  
-***
-
-08.05.01:  
-Use Case Name: ViewReceivedMessages  
-Use Case: US 08.05.01  
 Primary Actors: User  
-Goal: To show the user all of the messages they have received from other people  
-Trigger: The user selects the view received messages option from the menu  
-Precondition: The user is connected to the internet  
-Post-condition: The user is shown a list of all the messages other users have sent them, as well as the name of the author of each message.  
+Goal: To allow the signed in user to select a profile picture  
+Trigger: The user selects the choose image option when viewing their own profile  
+Precondition: The user is connected to the internet, knows the image they want to select, has that image on their device, and the image is either less than 65536 bytes, or it can be compressed to be less than that amount.  
+Post-condition: The user's profile picture is set to the image that they chose  
 
 Flow:  
-1. The system retrieves all the messages the user was sent
-1. The system displays all of the messages in a list, along with their author  
-
-Exceptions:  
-2. If the user was not sent any messages  
-2.1 The system displays a message indicating that the user has no messages  
-
-***
+1. The system allows the user to view images on their device  
+1. The user selects the image they want to upload  
+1. If the image is to large, the system resizes it to be at most 65535 bytes  
+1. The system uploads the image to the database  
+1. The system sets the user's profile picture to the selected one  
