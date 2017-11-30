@@ -9,4 +9,4 @@ The following requirements will be deferred until part 5:
 05.01.01 to 05.03.01  
 06.01.01 to 06.04.01  
 07.01.01  
-08.01.01, 08.02.01, 08.04.01, 08.05.01  
+08.01.01, 08.02.01, 08.04.01
