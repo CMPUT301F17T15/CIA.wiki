@@ -127,6 +127,3 @@ The user can create a new habit type when they are creating a new habit. Any hab
 
 US 08.04.01  
 The user can select an image to upload to their profile, and have it set as their profile picture.  
-
-US 08.05.01  
-Any photographic image the user chooses and upload for their profile picture must be under 65536 bytes.  
