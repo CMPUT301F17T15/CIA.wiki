@@ -16,6 +16,8 @@ This project is distributed under the MIT license.
 
 [Joda-Time](http://www.joda.org/joda-time/): Used to get set of days.  
 
+[FancyShowCaseView](https://github.com/faruktoptas/FancyShowCaseView): Used for user first login app tour. Showcasing major functionality.  
+
 # Images
 [History Icon](http://icons.iconarchive.com/icons/dtafalonso/android-lollipop/512/Play-Books-icon.png)  
 [Profile Icon](https://lh3.googleusercontent.com/H9yAIsZYqbIOh_E1ON90chVhO6SYSD6ucV-XirZXkMFDqLRjGoztobaxx1XS9CB4lfg=w300)  
