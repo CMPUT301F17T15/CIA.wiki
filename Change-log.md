@@ -2,6 +2,12 @@ December 1, 2017 -- Shipin Guan
 Showcasing major functionality for the home page for first time user.  
 Comments.  
 
+December 1, 2017 -- Jessica Prieto
+more UI changes
+
+November 30, 2017 -- Jessica Prieto
+Started UI changes
+
 November 30, 2017 -- Shipin Guan  
 Line Chart dataset fixed  
 
@@ -19,9 +25,16 @@ Intro video
 November 29, 2017 -- Adil Malik  
 Refactoring to eliminate Data Clumping  
 
+November 27, 2017 -- Jessica Prieto
+Implemented new follow system: new follow model
+
 November 27, 2017 -- Adil Malik  
 Cleaner UI  
-Image unit tests corrected  
+Image unit tests correcte
+
+November 26, 2017 -- Jessica Prieto
+Implemented follow requests and accepting requests
+Also filled in the activity for follow requests
 
 November 26, 2017 -- Adil Malik  
 Most UI tests are now much faster  
