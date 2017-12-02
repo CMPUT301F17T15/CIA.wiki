@@ -1,3 +1,10 @@
+December 1, 2017 -- Shipin Guan  
+Showcasing major functionality for the home page for first time user.  
+Comments.  
+
+November 30, 2017 -- Shipin Guan  
+Line Chart dataset fixed  
+
 November 30, 2017 -- Adil Malik  
 ElasticSearch now works for queries with multiple source parameters  
 Corrected unit tests for following methods in the Profile class  
