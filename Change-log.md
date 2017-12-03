@@ -1,3 +1,7 @@
+December 2, 2017 -- Adil Malik  
+Added statistic activities to UML diagram  
+Added way to determine missed habits without user signing in  
+
 December 1, 2017 -- Shipin Guan  
 Showcasing major functionality for the home page for first time user.  
 Comments.  
