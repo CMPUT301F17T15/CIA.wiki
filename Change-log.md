@@ -1,3 +1,7 @@
+December 3, 2017 -- Adil Malik  
+Finished UML diagram  
+Bug fixing  
+
 December 2, 2017 -- Adil Malik  
 Added statistic activities to UML diagram  
 Added way to determine missed habits without user signing in  
