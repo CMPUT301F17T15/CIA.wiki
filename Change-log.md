@@ -1,3 +1,7 @@
+December 4, 2017 -- Shipin Guan  
+Finishing up  
+Demo Video added to wiki home page  
+
 December 3, 2017 -- Adil Malik  
 Finished UML diagram  
 Bug fixing  
